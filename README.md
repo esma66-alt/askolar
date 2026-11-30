@@ -1,2 +1,2 @@
 # askolar
-yıldızlar gibi parlamak isteyenlerin yeri
+cildin aşkolar ile parıldasın 
