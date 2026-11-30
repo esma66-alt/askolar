@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pink Glow | Beauty & Skincare</title>
+<title>Pembe Işıltı | Güzellik Dünyası</title>
 
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@400;500;600;700;800&display=swap');
@@ -23,29 +23,62 @@ body {
   font-family: 'Poppins', sans-serif;
   background: #fff0f7;
   color: #9c2864;
+  overflow-x: hidden;
 }
 
+/* HAREKETLİ SİM EFEKTİ */
+.glitter {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 10;
+  overflow: hidden;
+}
+
+.sparkle {
+  position: absolute;
+  color: #ffffff;
+  text-shadow: 0 0 8px #ff42a5, 0 0 18px #ff8ac8;
+  animation: sparkle 3s infinite ease-in-out;
+  opacity: 0;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(.5) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.5) rotate(180deg);
+  }
+}
+
+/* ÜST MENÜ */
 .topbar {
-  background: #e83e98;
+  background: linear-gradient(90deg,#d92882,#ff72b5,#d92882);
   color: white;
   text-align: center;
-  padding: 12px;
+  padding: 13px;
   font-size: 12px;
   letter-spacing: 2px;
 }
 
 header {
-  background: #fffafd;
+  background: rgba(255,250,253,.95);
   padding: 22px 6%;
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
   gap: 15px;
+  box-shadow: 0 5px 20px #e83e9820;
+  position: relative;
+  z-index: 20;
 }
 
 .logo {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Playfair Display',serif;
   color: #e83e98;
   font-size: 32px;
 }
@@ -67,55 +100,40 @@ nav a:hover {
   color: #ff4da6;
 }
 
+/* ANA SAYFA */
 .hero {
-  min-height: 620px;
+  min-height: 650px;
   padding: 90px 7%;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-  background: linear-gradient(135deg, #ffe0ef, #ffb9dc, #fff0f8);
+  background:
+    radial-gradient(circle at 15% 20%,#ffffff 0,transparent 25%),
+    radial-gradient(circle at 85% 70%,#ff9bce 0,transparent 30%),
+    linear-gradient(135deg,#ffe0ef,#ffb9dc,#fff0f8);
   position: relative;
-  overflow: hidden;
-}
-
-.hero::before {
-  content: "✧  ✦  ✧  ✦  ✧  ✦";
-  position: absolute;
-  top: 35px;
-  left: 5%;
-  font-size: 30px;
-  color: white;
-  letter-spacing: 15px;
-}
-
-.hero::after {
-  content: "✦  ✧  ✦  ✧";
-  position: absolute;
-  bottom: 40px;
-  right: 5%;
-  font-size: 35px;
-  color: white;
 }
 
 .tag {
   background: white;
-  padding: 10px 24px;
-  border-radius: 30px;
+  padding: 12px 25px;
+  border-radius: 40px;
   color: #e83e98;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: bold;
   letter-spacing: 2px;
   margin-bottom: 25px;
+  box-shadow: 0 0 20px #ff8ac8;
 }
 
 .hero h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(48px, 10vw, 105px);
+  font-family: 'Playfair Display',serif;
+  font-size: clamp(48px,10vw,110px);
   line-height: 1.15;
   color: #d72c87;
-  text-shadow: 0 4px 15px #ffffff;
+  text-shadow: 0 0 15px white, 0 0 30px #ff8ac8;
 }
 
 .hero h1 span {
@@ -127,38 +145,41 @@ nav a:hover {
   max-width: 650px;
   margin: 25px auto;
   line-height: 2;
-  font-size: 16px;
+  font-size: 17px;
 }
 
 .button {
   display: inline-block;
-  background: linear-gradient(90deg, #df308b, #ff80bd);
+  background: linear-gradient(90deg,#df308b,#ff80bd);
   color: white;
-  padding: 16px 32px;
+  padding: 17px 35px;
   border-radius: 40px;
   text-decoration: none;
   font-weight: bold;
-  box-shadow: 0 8px 25px #e83e9850;
+  box-shadow: 0 0 20px #e83e9870;
   transition: .3s;
 }
 
 .button:hover {
-  transform: translateY(-5px);
+  transform: translateY(-5px) scale(1.04);
+  box-shadow: 0 0 30px #e83e98;
 }
 
+/* BÖLÜMLER */
 section {
-  padding: 85px 7%;
+  padding: 90px 7%;
 }
 
 .section-title {
   text-align: center;
-  margin-bottom: 45px;
+  margin-bottom: 50px;
 }
 
 .section-title h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(38px, 6vw, 65px);
+  font-family: 'Playfair Display',serif;
+  font-size: clamp(38px,6vw,68px);
   color: #dc398e;
+  text-shadow: 0 0 15px #ffc5e3;
 }
 
 .section-title p {
@@ -166,37 +187,38 @@ section {
   color: #a65b7f;
 }
 
+/* KARTLAR */
 .cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
   gap: 25px;
 }
 
 .card {
-  background: white;
-  border: 2px solid #ffd2e8;
-  border-radius: 25px;
-  padding: 30px 22px;
+  background: linear-gradient(145deg,#fff,#fff0f8);
+  border: 2px solid #ffc5e3;
+  border-radius: 28px;
+  padding: 32px 22px;
   text-align: center;
-  box-shadow: 0 10px 25px #ec91bd20;
+  box-shadow: 0 10px 30px #ec91bd35;
   transition: .3s;
 }
 
 .card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 15px 30px #ec91bd55;
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px #ec91bd70;
 }
 
 .emoji {
-  font-size: 52px;
+  font-size: 55px;
   margin-bottom: 18px;
 }
 
 .card h3 {
   color: #e23c91;
-  font-family: 'Playfair Display', serif;
-  font-size: 25px;
-  margin-bottom: 12px;
+  font-family: 'Playfair Display',serif;
+  font-size: 26px;
+  margin-bottom: 14px;
 }
 
 .card p {
@@ -205,16 +227,20 @@ section {
   line-height: 1.9;
 }
 
+/* PEMBE BANNER */
 .banner {
   text-align: center;
-  padding: 80px 7%;
-  background: linear-gradient(120deg, #e83e98, #ff9bca);
+  padding: 90px 7%;
+  background: linear-gradient(120deg,#d92882,#ff9bca,#e83e98);
   color: white;
+  position: relative;
+  overflow: hidden;
 }
 
 .banner h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(40px, 7vw, 75px);
+  font-family: 'Playfair Display',serif;
+  font-size: clamp(40px,7vw,78px);
+  text-shadow: 0 0 20px white;
 }
 
 .banner p {
@@ -222,6 +248,7 @@ section {
   line-height: 2;
 }
 
+/* BAKIM RUTİNİ */
 .routine {
   background: #fff8fc;
 }
@@ -236,20 +263,22 @@ section {
   align-items: center;
   gap: 20px;
   background: white;
-  padding: 22px;
-  margin-bottom: 16px;
-  border-radius: 20px;
-  box-shadow: 0 5px 20px #e83e9815;
+  padding: 24px;
+  margin-bottom: 17px;
+  border-radius: 22px;
+  border: 1px solid #ffd2e8;
+  box-shadow: 0 5px 25px #e83e9820;
 }
 
 .number {
   color: #e83e98;
-  font-size: 25px;
+  font-size: 28px;
   font-weight: 800;
 }
 
 .routine-item h3 {
-  margin-bottom: 5px;
+  margin-bottom: 6px;
+  color: #d93688;
 }
 
 .routine-item p {
@@ -258,15 +287,17 @@ section {
   line-height: 1.8;
 }
 
+/* İLETİŞİM */
 .contact {
   text-align: center;
-  background: linear-gradient(135deg, #ffe2f0, #fff5fa);
+  background: linear-gradient(135deg,#ffe2f0,#fff5fa);
 }
 
 .contact h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(38px, 7vw, 70px);
+  font-family: 'Playfair Display',serif;
+  font-size: clamp(38px,7vw,70px);
   color: #df368f;
+  text-shadow: 0 0 15px #ffc5e3;
 }
 
 .contact p {
@@ -282,7 +313,7 @@ footer {
   font-size: 13px;
 }
 
-@media (max-width: 600px) {
+@media(max-width:600px) {
   header {
     justify-content: center;
   }
@@ -293,7 +324,7 @@ footer {
   }
 
   .hero {
-    min-height: 540px;
+    min-height: 550px;
     padding: 65px 5%;
   }
 
@@ -306,17 +337,20 @@ footer {
 
 <body>
 
+<!-- SİM VE PARILTI TANECİKLERİ -->
+<div class="glitter" id="glitter"></div>
+
 <div class="topbar">
-  ✨ BEAUTY • SKINCARE • PINK DREAMS ✨
+  ✨ PEMBE GÜZELLİK DÜNYASINA HOŞ GELDİN ✨
 </div>
 
 <header>
-  <div class="logo">♡ Pink Glow</div>
+  <div class="logo">♡ Pembe Işıltı</div>
 
   <nav>
     <a href="#home">ANASAYFA</a>
     <a href="#care">CİLT BAKIMI</a>
-    <a href="#routine">RUTİNİMİZ</a>
+    <a href="#routine">BAKIM RUTİNİ</a>
     <a href="#contact">İLETİŞİM</a>
   </nav>
 </header>
@@ -324,27 +358,28 @@ footer {
 <main>
 
 <div class="hero" id="home">
-  <div class="tag">🎀 YOUR BEAUTY YOUR RULES 🎀</div>
+  <div class="tag">🎀 GÜZELLİĞİNİN IŞILTI NOKTASI 🎀</div>
 
   <h1>
-    GLOW
-    <span>LIKE A QUEEN ✨</span>
+    IŞILDA
+    <span>GÜZELİM! ✨</span>
   </h1>
 
   <p>
-    Güzelliğine biraz sevgi, cildine biraz ışıltı!
-    Cilt bakımı, güzellik önerileri ve pembe hayaller
-    için doğru yerdesin.
+    Cildine sevgi, hayatına ışıltı kat!
+    En güzel cilt bakım önerileri, güzellik sırları
+    ve kendine ayıracağın özel anlar burada.
+    Çünkü sen ışıldamayı hak ediyorsun! 💗
   </p>
 
-  <a href="#care" class="button">KEŞFET ♡</a>
+  <a href="#care" class="button">GÜZELLİK DÜNYASINI KEŞFET ♡</a>
 </div>
 
 <section id="care">
 
   <div class="section-title">
-    <h2>♡ Beauty Corner ♡</h2>
-    <p>Güzellik rutinimizin en sevilen parçaları!</p>
+    <h2>♡ Güzellik Köşemiz ♡</h2>
+    <p>Cildimize sevgiyle baktığımız özel köşemiz!</p>
   </div>
 
   <div class="cards">
@@ -352,44 +387,44 @@ footer {
     <div class="card">
       <div class="emoji">🫧</div>
       <h3>Cilt Temizliği</h3>
-      <p>Cildine uygun nazik temizleyicilerle bakımına başla.</p>
+      <p>Cildine uygun nazik temizleyicilerle bakımına güzel bir başlangıç yap.</p>
     </div>
 
     <div class="card">
       <div class="emoji">💧</div>
       <h3>Nemlendirme</h3>
-      <p>Cildinin ihtiyacına uygun nemlendiricilerle bakımını tamamla.</p>
+      <p>Cildinin ihtiyacına uygun nemlendiricilerle yumuşak bir his yakala.</p>
     </div>
 
     <div class="card">
       <div class="emoji">☀️</div>
       <h3>Güneş Koruması</h3>
-      <p>Günlük bakımında güneş koruyucunu unutma.</p>
+      <p>Günlük bakımında güneş koruyucunu kullanmayı unutma.</p>
     </div>
 
     <div class="card">
       <div class="emoji">🎀</div>
-      <h3>Self Care</h3>
-      <p>Kendine zaman ayır, kendini sev ve ışılda!</p>
+      <h3>Kendine Zaman Ayır</h3>
+      <p>Kendini sev, dinlen ve güzelliğinin tadını çıkar!</p>
     </div>
 
   </div>
 </section>
 
 <div class="banner">
-  <h2>SELF LOVE CLUB 💗</h2>
+  <h2>KENDİNİ SEV, IŞILDA! 💗</h2>
   <p>
     Güzellik kendini sevmekle başlar.
     <br>
-    Kendine iyi bak ve ışıldamaya devam et!
+    Kendine iyi bak ve parlamaya devam et!
   </p>
 </div>
 
 <section class="routine" id="routine">
 
   <div class="section-title">
-    <h2>My Skincare Routine</h2>
-    <p>Bakım rutinimize küçük bir rehber ♡</p>
+    <h2>Günlük Cilt Bakım Rutinimiz</h2>
+    <p>Güzel bir bakım için küçük adımlar ♡</p>
   </div>
 
   <div class="routine-list">
@@ -397,7 +432,7 @@ footer {
     <div class="routine-item">
       <div class="number">01</div>
       <div>
-        <h3>Cleanse 🫧</h3>
+        <h3>Temizle 🫧</h3>
         <p>Cilt tipine uygun nazik bir temizleyici kullan.</p>
       </div>
     </div>
@@ -405,7 +440,7 @@ footer {
     <div class="routine-item">
       <div class="number">02</div>
       <div>
-        <h3>Moisturize 💧</h3>
+        <h3>Nemlendir 💧</h3>
         <p>Cildinin ihtiyacına uygun nemlendirici uygula.</p>
       </div>
     </div>
@@ -413,8 +448,8 @@ footer {
     <div class="routine-item">
       <div class="number">03</div>
       <div>
-        <h3>Protect ☀️</h3>
-        <p>Sabahları güneş koruyucunu uygula.</p>
+        <h3>Koru ☀️</h3>
+        <p>Sabahları güneş koruyucunu uygulamayı unutma.</p>
       </div>
     </div>
 
@@ -422,11 +457,13 @@ footer {
 </section>
 
 <section class="contact" id="contact">
-  <h2>Let's Glow Together! 💌</h2>
+  <h2>Birlikte Işıldayalım! 💌</h2>
   <p>
     Güzellik ve cilt bakımı hakkında
+    <br>
     bizimle paylaşmak istediğin bir şey var mı?
   </p>
+
   <a class="button" href="mailto:hello@example.com">
     BİZE ULAŞ ♡
   </a>
@@ -435,8 +472,27 @@ footer {
 </main>
 
 <footer>
-  ♡ PINK GLOW © 2026 | Made with love & glitter ✨
+  ♡ PEMBE IŞILTI © 2026 | Sevgiyle ve ışıltıyla hazırlandı ✨
 </footer>
+
+<script>
+// HAREKETLİ SİM OLUŞTURMA
+const glitter = document.getElementById("glitter");
+
+for (let i = 0; i < 45; i++) {
+  const star = document.createElement("span");
+  star.className = "sparkle";
+  star.textContent = Math.random() > 0.5 ? "✦" : "✧";
+
+  star.style.left = Math.random() * 100 + "%";
+  star.style.top = Math.random() * 100 + "%";
+  star.style.animationDelay = Math.random() * 4 + "s";
+  star.style.animationDuration = (2 + Math.random() * 3) + "s";
+  star.style.fontSize = (10 + Math.random() * 17) + "px";
+
+  glitter.appendChild(star);
+}
+</script>
 
 </body>
 </html>
