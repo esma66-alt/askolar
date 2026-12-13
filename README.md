@@ -1,2 +1,2 @@
 # askolar
-cildin aşkolar ile parıldasın
+Yüzün aşkolar ile parıldasın
