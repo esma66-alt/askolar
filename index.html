@@ -111,9 +111,10 @@ nav a:hover {
   color:#ff4da6;
 }
 
+/* AÇILIŞ BAŞLIĞI (HERO) */
 .hero {
-  min-height:560px;
-  padding:75px 7%;
+  min-height:620px;
+  padding:85px 7%;
   display:flex;
   flex-direction:column;
   align-items:center;
@@ -139,7 +140,7 @@ nav a:hover {
 
 .hero h1 {
   font-family:'Playfair Display',serif;
-  font-size:clamp(46px,9vw,104px);
+  font-size:clamp(48px,10vw,108px);
   line-height:1.15;
   color:#d72c87;
   text-shadow:0 0 15px white,0 0 30px #ff8ac8;
@@ -161,7 +162,7 @@ nav a:hover {
   display:inline-block;
   background:linear-gradient(90deg,#df308b,#ff80bd);
   color:white;
-  padding:14px 28px;
+  padding:15px 30px;
   border:0;
   border-radius:40px;
   text-decoration:none;
@@ -172,12 +173,12 @@ nav a:hover {
 }
 
 .button:hover {
-  transform:translateY(-3px) scale(1.02);
-  box-shadow:0 0 28px rgba(232,62,152,.75);
+  transform:translateY(-4px) scale(1.03);
+  box-shadow:0 0 30px rgba(232,62,152,.8);
 }
 
 section {
-  padding:75px 7%;
+  padding:80px 7%;
   scroll-margin-top:85px;
 }
 
@@ -188,7 +189,7 @@ section {
 
 .section-title h2 {
   font-family:'Playfair Display',serif;
-  font-size:clamp(34px,6vw,58px);
+  font-size:clamp(35px,6vw,60px);
   color:#dc398e;
   text-shadow:0 0 15px #ffc5e3;
 }
@@ -196,9 +197,9 @@ section {
 .section-title p {
   margin-top:12px;
   color:var(--soft);
-  max-width:720px;
+  max-width:740px;
   margin-inline:auto;
-  line-height:1.8;
+  line-height:1.85;
 }
 
 .section-title .small-heart {
@@ -208,7 +209,6 @@ section {
 }
 
 /* TEST */
-
 .quiz-section {
   background:linear-gradient(135deg,#ffe2f0,#fff5fa);
 }
@@ -217,7 +217,7 @@ section {
   max-width:850px;
   margin:auto;
   background:white;
-  padding:32px;
+  padding:30px;
   border:2px solid #ffc5e3;
   border-radius:25px;
   box-shadow:0 10px 30px rgba(236,145,189,.2);
@@ -334,7 +334,6 @@ section {
 }
 
 /* SU HEDEFİ */
-
 .water-section {
   background:#fff8fc;
 }
@@ -425,7 +424,6 @@ section {
 }
 
 /* KARTLAR & BAKIM ALANLARI */
-
 .cards {
   display:grid;
   grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
@@ -433,22 +431,22 @@ section {
 }
 
 .card, .care-card {
-  background:white;
+  background:linear-gradient(145deg,#fff,#fff0f8);
   border:2px solid #ffc5e3;
   border-radius:25px;
   padding:28px 22px;
   text-align:center;
-  box-shadow:0 8px 25px rgba(236,145,189,.18);
+  box-shadow:0 10px 30px rgba(236,145,189,.2);
   transition:.3s;
 }
 
 .card:hover, .care-card:hover {
-  transform:translateY(-6px);
-  box-shadow:0 14px 30px rgba(236,145,189,.32);
+  transform:translateY(-7px);
+  box-shadow:0 15px 35px rgba(236,145,189,.35);
 }
 
 .emoji {
-  font-size:46px;
+  font-size:48px;
   margin-bottom:12px;
 }
 
@@ -462,7 +460,7 @@ section {
 .card p, .care-card p {
   color:#94617b;
   font-size:13.5px;
-  line-height:1.85;
+  line-height:1.9;
 }
 
 .card .button {
@@ -491,7 +489,6 @@ section {
 }
 
 /* ÜRÜN SONUÇLARI */
-
 .products-section {
   background:linear-gradient(135deg,#ffe2f0,#fff7fb);
 }
@@ -510,7 +507,7 @@ section {
   justify-content:center;
   flex-wrap:wrap;
   gap:10px;
-  margin-bottom:20px;
+  margin-bottom:18px;
 }
 
 .tab-btn {
@@ -615,27 +612,25 @@ section {
 }
 
 /* BANNER */
-
 .banner {
   text-align:center;
-  padding:75px 7%;
+  padding:80px 7%;
   background:linear-gradient(120deg,#d92882,#ff9bca,#e83e98);
   color:white;
 }
 
 .banner h2 {
   font-family:'Playfair Display',serif;
-  font-size:clamp(36px,7vw,68px);
-  text-shadow:0 0 20px rgba(255,255,255,.8);
+  font-size:clamp(38px,7vw,72px);
+  text-shadow:0 0 20px white;
 }
 
 .banner p {
-  margin-top:16px;
+  margin-top:18px;
   line-height:2;
 }
 
 /* İLETİŞİM */
-
 .contact {
   text-align:center;
   background:linear-gradient(135deg,#ffe2f0,#fff5fa);
@@ -643,12 +638,12 @@ section {
 
 .contact h2 {
   font-family:'Playfair Display',serif;
-  font-size:clamp(36px,7vw,62px);
+  font-size:clamp(38px,7vw,65px);
   color:#df368f;
 }
 
 .contact p {
-  margin:18px auto 10px;
+  margin:20px auto 10px;
   line-height:2;
 }
 
@@ -672,8 +667,8 @@ footer {
   header {justify-content:center}
   nav {justify-content:center;gap:10px}
   nav a {font-size:10px}
-  .hero {min-height:500px;padding:60px 5%}
-  section {padding:55px 5%}
+  .hero {min-height:540px;padding:65px 5%}
+  section {padding:60px 5%}
   .water-box, .quiz-box {padding:20px}
   .glasses {gap:9px}
   .glass {min-height:72px;font-size:25px}
@@ -691,12 +686,13 @@ footer {
 <div class="glitter" id="glitter"></div>
 
 <div class="topbar">
-  ✨ PARILDA AŞKOM GÜZELLİK DÜNYASINA HOŞ GELDİN ✨
+  ✨ PEMBE GÜZELLİK DÜNYASINA HOŞ GELDİN ✨
 </div>
 
 <header>
   <div class="logo">♡ Parılda Aşkom</div>
   <nav>
+    <a href="#home">ANASAYFA</a>
     <a href="#quiz">CİLT TESTİ</a>
     <a href="#water">SU HEDEFİ</a>
     <a href="#care">CİLT TEMİZLİĞİ</a>
@@ -709,11 +705,30 @@ footer {
 
 <main>
 
-<!-- 1. EN BAŞTA: HANGİ CİLT TİPİSİN? TESTİ -->
+<!-- AÇILIŞ BAŞLIĞI (HERO) -->
+<div class="hero" id="home">
+  <div class="tag">🎀 GÜZELLİĞİNİN IŞILTI NOKTASI 🎀</div>
+
+  <h1>
+    PARILDA
+    <span>AŞKOM! ✨</span>
+  </h1>
+
+  <p>
+    Cildin kurumuş mu? Eskisi gibi parlamıyor mu?
+    Hiç sorun yokk AŞKOLAR bu yüzden var.
+    Cildine ışıltı katmaya hazır mısııınnn?
+    Hadi başlayalım ✨
+  </p>
+
+  <a href="#quiz" class="button">AŞKOLAR DÜNYASINI KEŞFET ♡</a>
+</div>
+
+<!-- 1. HANGİ CİLT TİPİSİN? TESTİ -->
 <section class="quiz-section" id="quiz">
   <div class="section-title">
     <h2>🎀 Hangi Cilt Tipisin? 🎀</h2>
-    <p>Aşkom, 8 soruluk testle cildini tanıyalım ve sana özel nemlendirici + güneş koruyucu önerilerini açalım!</p>
+    <p>Aşkom, cildini biraz tanıyalım!</p>
   </div>
 
   <div class="quiz-box">
@@ -747,7 +762,7 @@ footer {
   </div>
 </section>
 
-<!-- 2. TESTİN ALTINDA: SU HEDEFİ -->
+<!-- 2. SU HEDEFİ -->
 <section class="water-section" id="water">
   <div class="section-title">
     <h2>💧 Su Hedefimiz 💧</h2>
@@ -758,11 +773,13 @@ footer {
     <h3>Bugünkü Su Hedefin 🥤</h3>
 
     <p>
-      Işıltılı bir cilt için içten nem desteği çok önemlidir.
-      Yetişkinler için günde yaklaşık 2 Litre (8 bardak x 250 ml) su iyi bir günlük takip hedefidir.
+      Kusursuz bir cilt istiyorsak önce cildimizin nem
+      dengesini oluşturmalıyız. Yetişkin bir insan için
+      günde 2 Litre su genel bir takip hedefi olabilir.
+      İlk hedefin bu Aşkom! 💗
     </p>
 
-    <div class="water-count" id="waterCount">0 / 8 Bardak  •  0 ml</div>
+    <div class="water-count" id="waterCount">0 / 8 Bardak</div>
 
     <div class="water-track">
       <div class="water-fill" id="waterFill"></div>
@@ -798,30 +815,30 @@ footer {
 <section id="care">
   <div class="section-title">
     <h2>🫧 Cilt Temizliği ✨</h2>
-    <p>Nazik temizlikle güne başlayalım, cildin bariyerini yormadan kiri ve fazla yağı arındıralım.</p>
-    <div class="small-heart">🫧 ✧ 💗</div>
+    <p>Cildimize sevgiyle bakmamız için nazik temizlikle başlayalım.</p>
+    <div class="small-heart">🫧 ✧ ♡</div>
   </div>
 
   <div class="cards">
     <div class="card">
       <div class="emoji">🫧</div>
-      <h3>Sabah ve Akşam Temizliği</h3>
-      <p>Sabah gece biriken yağı ve bakım kalıntılarını, akşam ise gün boyu biriken güneş kremi, makyaj ve çevresel kirleri nazikçe temizle.</p>
-      <a class="button" href="#moisture">Nemlendirmeye Geç ♡</a>
+      <h3>Cilt Temizliği</h3>
+      <p>Cilt tipine uygun nazik temizleyicilerle sabah ve akşam cildini yormadan arındır.</p>
+      <a class="button" href="#products" data-jump-cat="cleansers">Temizleyicileri Gör ♡</a>
     </div>
 
     <div class="card">
-      <div class="emoji">🌸</div>
-      <h3>Ilık Su ve Nazik Hareketler</h3>
-      <p>Çok sıcak su cildi kurutabilir. Cildini sertçe ovalamak yerine parmak uçlarınla 30-40 saniye nazikçe masaj yapıp ılık suyla durula.</p>
-      <a class="button" href="#products">Ürünleri İncele ♡</a>
+      <div class="emoji">💧</div>
+      <h3>Nemlendirme</h3>
+      <p>Cildinin ihtiyacına uygun nemlendiricilerle bariyerini koru ve yumuşak bir his yakala.</p>
+      <a class="button" href="#moisture">Nemlendirmeyi Öğren ♡</a>
     </div>
 
     <div class="card">
-      <div class="emoji">⚖️</div>
-      <h3>Dengeli Formül Seçimi</h3>
-      <p>Temizlik sonrası cildin "gergin" veya "gıcırdayan" bir his bırakmamalı. Temiz, yumuşak ve rahat bir his en doğru işarettir.</p>
-      <a class="button" href="#sun">Güneş Korumasına Bak ♡</a>
+      <div class="emoji">☀️</div>
+      <h3>Güneş Koruması</h3>
+      <p>Günlük bakımında geniş spektrumlu güneş koruyucunu kullanmayı asla unutma.</p>
+      <a class="button" href="#sun">Korunmayı Öğren ♡</a>
     </div>
   </div>
 </section>
@@ -830,7 +847,7 @@ footer {
 <section id="moisture" class="care-section">
   <div class="section-title">
     <h2>💧 Nemlendirme Köşesi</h2>
-    <p>Temiz cilde nemi kilitlemek, bariyeri güçlendirmek ve gün boyu esneklik sağlamak için nemlendirme adımını atlama Aşkom!</p>
+    <p>Cildine ihtiyacı olan nemi vermeyi unutma Aşkom! Doğru doku ve düzenli uygulama cildin ışıltısını belirler.</p>
   </div>
 
   <div class="cards">
@@ -839,29 +856,28 @@ footer {
       <h3>Cilt Tipine Göre Doku</h3>
       <ul class="detail-list">
         <li><strong>Kuru Cilt:</strong> Seramid, shea yağı ve yoğun krem dokular.</li>
-        <li><strong>Yağlı / Akneye Eğilimli Cilt:</strong> Yağsız (oil-free), jel veya su bazlı hafif dokular.</li>
+        <li><strong>Yağlı Cilt:</strong> Yağsız (oil-free), jel veya su bazlı hafif dokular.</li>
         <li><strong>Karma Cilt:</strong> T bölgesini ağırlaştırmayan dengeli losyon/jel-krem dokular.</li>
         <li><strong>Hassas & Normal Cilt:</strong> Parfümsüz, yatıştırıcı ve bariyer destekleyici formüller.</li>
       </ul>
     </div>
 
     <div class="care-card">
-      <div class="emoji">💦</div>
+      <div class="emoji">💗</div>
       <h3>Nemli Cilde Uygulama</h3>
       <ul class="detail-list">
-        <li>Yüzünü yıkadıktan hemen sonra cilt hafif nemliyken nemlendirici uygula.</li>
-        <li>Nemlendirici, cildin yüzeyindeki suyu hapsetmeye yardımcı olur.</li>
-        <li>Göz çevresine fazla baskı yapmadan ince bir tabaka halinde sür.</li>
+        <li>Temizleme sonrasında cilt hafif nemliyken nemlendirici sürmek suyu cilde hapseder.</li>
+        <li>Sabah rutini: Temizleyici → Nemlendirici → Güneş Koruyucu.</li>
+        <li>Akşam rutini: Temizleyici → Nemlendirici.</li>
       </ul>
     </div>
 
     <div class="care-card">
       <div class="emoji">✨</div>
-      <h3>Rutin Sıralaması</h3>
+      <h3>Az Ama Öz Bakım</h3>
       <ul class="detail-list">
-        <li><strong>Sabah:</strong> Temizleyici → (Varsa serum) → Nemlendirici → Güneş Koruyucu.</li>
-        <li><strong>Akşam:</strong> Temizleyici → (Varsa serum) → Nemlendirici.</li>
-        <li>Yeni ürün eklerken cildinin tepkisini gözlemlemek için adım adım ilerle.</li>
+        <li>Bir anda çok fazla ürün kullanmak yerine cildinin tolere ettiği basit bir rutin kur.</li>
+        <li>Yüz yıkama jelinden sonra nemlendirici atlanırsa cilt daha fazla yağ üretebilir veya kuruyabilir.</li>
       </ul>
     </div>
   </div>
@@ -871,7 +887,7 @@ footer {
 <section id="sun" class="care-section" style="background:#fff0f7">
   <div class="section-title">
     <h2>☀️ Güneş Koruması</h2>
-    <p>Erken yaşlanma belirtileri, lekeler ve güneş hasarına karşı en etkili günlük adım güneş koruyucudur!</p>
+    <p>Güneşli günlerde de bulutlu günlerde de cildini lekelerden ve erken yaşlanma belirtilerinden koru!</p>
   </div>
 
   <div class="cards">
@@ -879,9 +895,9 @@ footer {
       <div class="emoji">🌞</div>
       <h3>SPF 30–50+ Geniş Spektrum</h3>
       <ul class="detail-list">
-        <li>Hem UVA (yaşlanma ve leke) hem UVB (güneş yanığı) koruması sağlayan geniş spektrumlu ürünler seç.</li>
-        <li>Günlük kullanımda en az SPF 30, yoğun güneş veya açık havada SPF 50+ tercih et.</li>
-        <li>Güneş koruyucuyu nemlendiriciden sonra, rutinin son adımı olarak uygula.</li>
+        <li>Hem UVA hem UVB koruması sağlayan geniş spektrumlu ürün seç.</li>
+        <li>Günlük kullanımda en az SPF 30, yoğun güneşte SPF 50+ tercih et.</li>
+        <li>Nemlendiriciden sonra, rutinin son adımı olarak uygula.</li>
       </ul>
     </div>
 
@@ -889,34 +905,33 @@ footer {
       <div class="emoji">🧴</div>
       <h3>Doğru Miktar ve Yenileme</h3>
       <ul class="detail-list">
-        <li>Yüz ve boyun için yeterli miktarda (yaklaşık iki parmak kuralı civarında) sür.</li>
-        <li>Dışarı çıkmadan 15-20 dakika önce uygula.</li>
-        <li>Güneşte kalındığında yaklaşık 2 saatte bir, terleme veya yüzme sonrası yenile.</li>
+        <li>Yüz ve boyun için yaklaşık iki parmak kuralı kadar yeterli miktarda sür.</li>
+        <li>Dışarı çıkmadan 15–20 dakika önce uygula.</li>
+        <li>Dışarıda uzun süre kalıyorsan 2 saatte bir ve terleme/yüzme sonrası yenile.</li>
       </ul>
     </div>
 
     <div class="care-card">
       <div class="emoji">🧢</div>
-      <h3>Bulutlu Günler ve Ek Önlem</h3>
+      <h3>Bulutlu Günler ve Ek Koruma</h3>
       <ul class="detail-list">
-        <li>UV ışınlarının önemli bir kısmı bulutlu havalarda ve cam kenarlarında da cilde ulaşır.</li>
-        <li>Öğle saatlerinde şapka, güneş gözlüğü ve gölge ile korumanı destekle.</li>
-        <li>Akşam temizliğinde güneş kremini cildinden tamamen arındırmayı unutma.</li>
+        <li>Bulutlu havalarda da UV ışınları cilde ulaşmaya devam eder.</li>
+        <li>Şapka, gölge ve güneş gözlüğüyle korumayı destekle.</li>
+        <li>Akşam mutlaka yüz temizleme jeliyle güneş kremini arındır.</li>
       </ul>
     </div>
   </div>
 </section>
 
-<!-- 6. ÜRÜN REHBERİ (5 CİLT TİPİ x 10 NEMLENDİRİCİ + 10 GÜNEŞ KORUYUCU) -->
+<!-- 6. ÜRÜN REHBERİ (5 CİLT TİPİ x 10 TEMİZLEYİCİ + 10 NEMLENDİRİCİ + 10 GÜNEŞ KORUYUCU) -->
 <section class="products-section" id="products">
   <div class="section-title">
     <h2>🎀 Aşkomun Ürün Rehberi 🎀</h2>
-    <p>5 cilt tipinin her biri için 10'ar nemlendirici ve 10'ar güneş koruyucu önerisi!</p>
+    <p>Her cilt tipi için 10 yüz temizleme jeli, 10 nemlendirici ve 10 güneş koruyucu önerisi!</p>
   </div>
 
   <p class="products-intro">
-    Test sonucuna göre cilt tipin otomatik seçilir veya aşağıdaki cilt tipi butonlarından istediğini seçebilirsin.
-    Ardından <strong>Nemlendiriciler</strong> ve <strong>Güneş Koruyucuları</strong> arasında geçiş yaparak genel fiyat aralıklarıyla inceleyebilirsin. 💗
+    Test sonucuna göre cilt tipin otomatik seçilir ya da aşağıdan istediğin cilt tipini ve kategoriyi seçebilirsin. 💗
   </p>
 
   <div class="skin-tabs" id="skinTabs">
@@ -928,19 +943,20 @@ footer {
   </div>
 
   <div class="category-tabs" id="categoryTabs">
-    <button class="tab-btn active" data-cat="moisturizers">💧 Nemlendiriciler (10)</button>
+    <button class="tab-btn active" data-cat="cleansers">🫧 Yüz Temizleme Jelleri (10)</button>
+    <button class="tab-btn" data-cat="moisturizers">💧 Nemlendiriciler (10)</button>
     <button class="tab-btn" data-cat="sunscreens">☀️ Güneş Koruyucuları (10)</button>
   </div>
 
   <div id="productHeading" class="product-result-title">
-    🎀 Normal Cilt İçin Nemlendiriciler (10 Ürün) 🎀
+    🎀 Normal Cilt İçin Yüz Temizleme Jelleri (10 Ürün) 🎀
   </div>
 
   <div id="productGrid" class="product-grid"></div>
 
   <p class="product-note">
-    ♡ Belirtilen tutarlar genel piyasa fikir vermesi amaçlı yaklaşık fiyat aralıklarıdır; satıcıya, gramaja ve kampanyalara göre değişebilir.
-    İçerik listesini kontrol etmeyi unutma; bu rehber dermatolojik tanı veya tıbbi tavsiye yerine geçmez.
+    ♡ Belirtilen tutarlar genel piyasa fikir vermesi amaçlı yaklaşık fiyat aralıklarıdır; mağazaya, boyuta ve kampanyalara göre değişebilir.
+    İçerik listesini kontrol etmeyi unutma; bu liste dermatolojik teşhis yerine geçmez.
   </p>
 </section>
 
@@ -973,7 +989,7 @@ footer {
 <script>
 /* PARILTILAR */
 const glitter = document.getElementById("glitter");
-for (let i = 0; i < 36; i++) {
+for (let i = 0; i < 40; i++) {
   const star = document.createElement("span");
   star.className = "sparkle";
   star.textContent = Math.random() > .5 ? "✦" : "✧";
@@ -985,9 +1001,21 @@ for (let i = 0; i < 36; i++) {
   glitter.appendChild(star);
 }
 
-/* 5 CİLT TİPİ x (10 NEMLENDİRİCİ + 10 GÜNEŞ KORUYUCU) */
+/* 5 CİLT TİPİ x (10 YÜZ TEMİZLEME JELİ + 10 NEMLENDİRİCİ + 10 GÜNEŞ KORUYUCU) */
 const productCatalog = {
   normal: {
+    cleansers: [
+      { name:"Vichy Pureté Thermale Fresh Cilt Temizleyici Jel", price:"Yaklaşık 550 – 750 TL", note:"Tüm cilt tipleri için sunulan ferah temizleme jeli." },
+      { name:"Bioderma Sensibio Foaming Gel", price:"Yaklaşık 550 – 750 TL", note:"Hassas ve normal ciltler için nazik temizleme." },
+      { name:"La Roche-Posay Toleriane Nemlendirme Etkili Temizleyici", price:"Yaklaşık 700 – 1.050 TL", note:"Nazik temizleyici arayanlar için." },
+      { name:"CeraVe Normal ve Kuruya Dönük Ciltler İçin Nemlendiren Temizleyici", price:"Yaklaşık 650 – 950 TL", note:"Seramid ve hyalüronik asit içeren nemlendirici temizleyici." },
+      { name:"Hada Labo Tokyo Arındırıcı Yüz Temizleme Jeli", price:"Yaklaşık 450 – 700 TL", note:"Günlük nazik arındırma sağlayan jel temizleyici." },
+      { name:"Simple Kind To Skin Refreshing Facial Wash", price:"Yaklaşık 220 – 350 TL", note:"Günlük nazik temizleme alternatifi." },
+      { name:"Sebamed Likit Yüz ve Vücut Temizleyici", price:"Yaklaşık 500 – 750 TL", note:"Yüz ve vücut temizliğinde kullanılabilen seçenek." },
+      { name:"Cetaphil Gentle Skin Cleanser", price:"Yaklaşık 550 – 850 TL", note:"Nazik temizleme isteyenler için alternatif." },
+      { name:"Avène Tolérance Extremely Gentle Cleanser", price:"Yaklaşık 650 – 950 TL", note:"Hassasiyet yaşayan ciltler için nazik bakım alternatifi." },
+      { name:"Bioderma Hydrabio Gel Moussant", price:"Yaklaşık 550 – 800 TL", note:"Nem odaklı temizleme alternatifi." }
+    ],
     moisturizers: [
       { name:"CeraVe Moisturizing Lotion", price:"Yaklaşık 650 – 950 TL", note:"Seramid ve hyalüronik asit ile gün boyu dengeli nem." },
       { name:"Bioderma Hydrabio Gel-Crème", price:"Yaklaşık 700 – 1.050 TL", note:"Normal ve susuz kalmış ciltler için ferah nemlendirme." },
@@ -1014,6 +1042,18 @@ const productCatalog = {
     ]
   },
   dry: {
+    cleansers: [
+      { name:"CeraVe Nemlendiren Temizleyici", price:"Yaklaşık 650 – 950 TL", note:"Seramid ve hyalüronik asit içeren temizleyici." },
+      { name:"Bioderma Atoderm Intensive Foaming Gel", price:"Yaklaşık 600 – 900 TL", note:"Kuru ve çok kuru ciltler için temizleme alternatifi." },
+      { name:"La Roche-Posay Toleriane Caring Wash", price:"Yaklaşık 750 – 1.100 TL", note:"Nazik temizleme ve konfor hissi için." },
+      { name:"Caudalie VinoHydra Moisturizing Cleansing Gel", price:"Yaklaşık 650 – 950 TL", note:"Nem odaklı temizleme alternatifi." },
+      { name:"Skin401 Gentle Moist Cleansing Gel", price:"Yaklaşık 400 – 650 TL", note:"Nemlendirici temizleme jeli." },
+      { name:"Cetaphil Gentle Skin Cleanser", price:"Yaklaşık 550 – 850 TL", note:"Nazik temizleme alternatifi." },
+      { name:"Avène XeraCalm A.D Cleansing Oil", price:"Yaklaşık 700 – 1.050 TL", note:"Çok kuru ciltler için temizleme alternatifi." },
+      { name:"Eucerin DermatoCLEAN Mild Cleansing Milk", price:"Yaklaşık 550 – 850 TL", note:"Hassas ve kuru ciltler için alternatif." },
+      { name:"Simple Kind To Skin Moisturising Facial Wash", price:"Yaklaşık 220 – 350 TL", note:"Günlük temizleme seçeneği." },
+      { name:"Bioderma Sensibio Foaming Gel", price:"Yaklaşık 550 – 750 TL", note:"Nazik temizleme alternatifi." }
+    ],
     moisturizers: [
       { name:"CeraVe Moisturising Cream", price:"Yaklaşık 750 – 1.150 TL", note:"3 temel seramid ile kuru cilt bariyerini yoğun destekler." },
       { name:"Bioderma Atoderm Intensive Baume", price:"Yaklaşık 800 – 1.250 TL", note:"Kuruluk ve gerginlik hissine karşı yoğun besleyici bakım." },
@@ -1040,6 +1080,18 @@ const productCatalog = {
     ]
   },
   oily: {
+    cleansers: [
+      { name:"La Roche-Posay Effaclar Temizleyici Jel", price:"Yaklaşık 450 – 750 TL", note:"Yağlı ve akneye eğilimli ciltler için." },
+      { name:"Bioderma Sebium Gel Moussant", price:"Yaklaşık 550 – 750 TL", note:"Yağlı ve karma ciltler için temizleme alternatifi." },
+      { name:"Bioxcin Acnium Sebum Dengeleyici Yüz Yıkama Jeli", price:"Yaklaşık 230 – 380 TL", note:"Yağlı ve akneye eğilimli ciltlere yönelik." },
+      { name:"COSRX Low pH Good Morning Gel Cleanser", price:"Yaklaşık 450 – 700 TL", note:"Düşük pH'lı jel temizleyici." },
+      { name:"Avène Cleanance Temizleme Jeli", price:"Yaklaşık 450 – 700 TL", note:"Yağlı ve akneye eğilimli ciltler için." },
+      { name:"CeraVe Köpüren Temizleyici", price:"Yaklaşık 600 – 900 TL", note:"Normal ve yağlı ciltler için köpüren temizleyici." },
+      { name:"The Purest Solutions Salisilik Asit Temizleyici", price:"Yaklaşık 250 – 420 TL", note:"Salisilik asit içeren arındırıcı alternatif." },
+      { name:"SVR Sebiaclear Gel Moussant", price:"Yaklaşık 550 – 850 TL", note:"Yağlı ve akneye eğilimli ciltler için alternatif." },
+      { name:"Vichy Normaderm Phytosolution Purifying Gel", price:"Yaklaşık 650 – 950 TL", note:"Yağlı ciltler için arındırıcı temizleme." },
+      { name:"Neutrogena Hydro Boost Water Gel Cleanser", price:"Yaklaşık 320 – 520 TL", note:"Jel dokulu günlük temizleme alternatifi." }
+    ],
     moisturizers: [
       { name:"Neutrogena Hydro Boost Gel-Cream (Yağsız)", price:"Yaklaşık 450 – 750 TL", note:"Hafif jel yapısıyla yağlı ciltte ağırlık yapmaz." },
       { name:"La Roche-Posay Effaclar Mat", price:"Yaklaşık 750 – 1.150 TL", note:"Parlamayı dengelemeye yardımcı matlaştırıcı bakım." },
@@ -1066,6 +1118,18 @@ const productCatalog = {
     ]
   },
   combination: {
+    cleansers: [
+      { name:"Bioderma Sebium Gel Moussant", price:"Yaklaşık 550 – 750 TL", note:"Karma ve yağlı ciltler için." },
+      { name:"Avène Cleanance Temizleme Jeli", price:"Yaklaşık 450 – 700 TL", note:"Özellikle yağlanmaya eğilimli bölgeler için." },
+      { name:"The Purest Solutions Temizleyici Jelleri", price:"Yaklaşık 250 – 420 TL", note:"İçerik ve formülünü cilt ihtiyacına göre seç." },
+      { name:"Simple Kind To Skin Refreshing Facial Wash", price:"Yaklaşık 220 – 350 TL", note:"Günlük nazik temizleme alternatifi." },
+      { name:"CeraVe Köpüren Temizleyici", price:"Yaklaşık 600 – 900 TL", note:"Normal ve yağlı ciltlere yönelik." },
+      { name:"La Roche-Posay Effaclar Temizleyici", price:"Yaklaşık 450 – 750 TL", note:"Yağlanmaya eğilimli bölgeler için." },
+      { name:"Cosmed Karma Cilt Yüz Yıkama Jeli", price:"Yaklaşık 350 – 550 TL", note:"Karma ciltler için ürün alternatifi." },
+      { name:"Bioderma Sensibio Foaming Gel", price:"Yaklaşık 550 – 750 TL", note:"Daha nazik temizleme isteyenler için." },
+      { name:"Vichy Pureté Thermale Fresh Cleansing Gel", price:"Yaklaşık 550 – 750 TL", note:"Tüm cilt tiplerine uygun temizleme alternatifi." },
+      { name:"COSRX Low pH Good Morning Gel Cleanser", price:"Yaklaşık 450 – 700 TL", note:"Düşük pH'lı jel temizleyici." }
+    ],
     moisturizers: [
       { name:"Neutrogena Hydro Boost Water Gel", price:"Yaklaşık 450 – 750 TL", note:"T bölgesini yağlandırmadan yanaklara nem verir." },
       { name:"CeraVe Moisturizing Lotion", price:"Yaklaşık 650 – 950 TL", note:"Karma ciltlerde dengeli, orta hafiflikte nemlendirici." },
@@ -1092,6 +1156,18 @@ const productCatalog = {
     ]
   },
   sensitive: {
+    cleansers: [
+      { name:"La Roche-Posay Toleriane Caring Wash", price:"Yaklaşık 750 – 1.100 TL", note:"Nazik temizleme alternatifi." },
+      { name:"CeraVe Nemlendiren Temizleyici", price:"Yaklaşık 650 – 950 TL", note:"Seramid ve hyalüronik asit içeren temizleyici." },
+      { name:"Round Lab 1025 Dokdo Cleanser", price:"Yaklaşık 550 – 850 TL", note:"Nazik jel temizleyici." },
+      { name:"Beauty of Joseon Green Plum Refreshing Cleanser", price:"Yaklaşık 500 – 750 TL", note:"Hafif jel temizleyici alternatifi." },
+      { name:"Bioderma Sensibio Foaming Gel", price:"Yaklaşık 550 – 750 TL", note:"Hassas ciltler için nazik temizleme." },
+      { name:"Avène Tolérance Extremely Gentle Cleanser", price:"Yaklaşık 650 – 950 TL", note:"Hassas ciltlere yönelik nazik bakım." },
+      { name:"Cetaphil Gentle Skin Cleanser", price:"Yaklaşık 550 – 850 TL", note:"Nazik temizleme alternatifi." },
+      { name:"Simple Kind To Skin Refreshing Facial Wash", price:"Yaklaşık 220 – 350 TL", note:"Günlük nazik temizleme." },
+      { name:"Eucerin DermatoCLEAN Mild Cleansing Milk", price:"Yaklaşık 550 – 850 TL", note:"Nazik temizleme alternatifi." },
+      { name:"Uriage Toléderm Cleansing Milk", price:"Yaklaşık 550 – 850 TL", note:"Hassas ciltlere yönelik alternatif." }
+    ],
     moisturizers: [
       { name:"La Roche-Posay Toleriane Sensitive", price:"Yaklaşık 750 – 1.200 TL", note:"Hassas ciltlere yönelik yatıştırıcı ve sade formül." },
       { name:"Bioderma Sensibio Defensive", price:"Yaklaşık 750 – 1.150 TL", note:"Hassasiyete yatkın cilt bariyerini destekler." },
@@ -1128,27 +1204,31 @@ const skinNames = {
 };
 
 const skinDescriptions = {
-  normal:"Cildin genel olarak dengeli görünüyor. Hafif-orta dokulu nemlendiriciler ve günlük geniş spektrumlu güneş korumasıyla bu ışıltıyı koruyabilirsin.",
-  dry:"Cildin neme ve bariyer desteğine ihtiyaç duyuyor. Yoğun nemlendiriciler ve besleyici güneş koruyucular cildine çok iyi gelir.",
-  oily:"Cildin yağlanmaya yatkın olabilir. Yağsız, jel veya su bazlı nemlendiriciler ve mat/hafif bitişli güneş koruyucular ideal seçimdir.",
-  combination:"T bölgen yağlı, yanakların kuru/normal olabilir. Dengeli, gözenek tıkamayan nemlendiriciler ve hafif güneş koruyucular tercih edebilirsin.",
-  sensitive:"Cildin çabuk tepki verebilir. Parfümsüz, yatıştırıcı içerikli nemlendiriciler ve hassas ciltlere uygun güneş koruyucular öne çıkar."
+  normal:"Cildin genel olarak dengeli görünüyor. Nazik temizlik, hafif-orta dokulu nemlendirici ve günlük geniş spektrumlu güneş korumasıyla bu dengeyi koruyabilirsin.",
+  dry:"Cildin kuruluğa ve gerginliğe yatkın olabilir. Nemlendirici temizleyiciler, yoğun nemlendirici kremler ve besleyici güneş koruyucular tercih edebilirsin.",
+  oily:"Cildin yağlanmaya yatkın olabilir. Cildini aşırı kurutmadan temizleyen jeller, yağsız nemlendiriciler ve mat bitişli güneş koruyucular idealdir.",
+  combination:"Cildinin bazı bölgeleri yağlı, bazı bölgeleri kuru olabilir. Dengeli temizleyiciler, gözenek tıkamayan nemlendiriciler ve hafif güneş koruyucular tercih edebilirsin.",
+  sensitive:"Cildin hassasiyete yatkın olabilir. Parfümsüz, nazik ve yatıştırıcı formülleri tercih etmek ve yeni ürünleri dikkatli denemek iyi olabilir."
 };
 
 const productHeading = document.getElementById("productHeading");
 const productGrid = document.getElementById("productGrid");
 
 let selectedSkin = "normal";
-let selectedCategory = "moisturizers";
+let selectedCategory = "cleansers";
+
+const categoryMeta = {
+  cleansers: { label: "Yüz Temizleme Jelleri", icon: "🫧", badge: "TEMİZLEME JELİ" },
+  moisturizers: { label: "Nemlendiriciler", icon: "💧", badge: "NEMLENDİRİCİ" },
+  sunscreens: { label: "Güneş Koruyucuları", icon: "☀️", badge: "GÜNEŞ KORUYUCU" }
+};
 
 function renderProducts() {
-  const catLabel = selectedCategory === "moisturizers" ? "Nemlendiriciler" : "Güneş Koruyucuları";
-  const badgeIcon = selectedCategory === "moisturizers" ? "💧" : "☀️";
-  const badgeText = selectedCategory === "moisturizers" ? "NEMLENDİRİCİ" : "GÜNEŞ KORUYUCU";
+  const meta = categoryMeta[selectedCategory];
   const list = productCatalog[selectedSkin][selectedCategory];
 
   productHeading.textContent =
-    "🎀 " + skinNames[selectedSkin] + " İçin " + catLabel + " (" + list.length + " Ürün) 🎀";
+    "🎀 " + skinNames[selectedSkin] + " İçin " + meta.label + " (" + list.length + " Ürün) 🎀";
 
   productGrid.innerHTML = "";
 
@@ -1157,7 +1237,7 @@ function renderProducts() {
     card.className = "product-card";
     card.innerHTML =
       '<div>' +
-        '<div class="product-badge">' + badgeIcon + '<span>' + badgeText + ' #' + (idx + 1) + '</span></div>' +
+        '<div class="product-badge">' + meta.icon + '<span>' + meta.badge + ' #' + (idx + 1) + '</span></div>' +
         '<h4>' + item.name + '</h4>' +
         '<div class="product-price">' + item.price + '</div>' +
       '</div>' +
@@ -1190,6 +1270,13 @@ document.querySelectorAll("#categoryTabs .tab-btn").forEach(btn => {
   });
 });
 
+document.querySelectorAll("[data-jump-cat]").forEach(link => {
+  link.addEventListener("click", () => {
+    selectedCategory = link.dataset.jumpCat;
+    syncTabsAndRender();
+  });
+});
+
 /* SU HEDEFİ */
 let waterGlasses = 0;
 try {
@@ -1214,7 +1301,7 @@ function updateWater() {
   waterFill.style.width = ((waterGlasses / 8) * 100) + "%";
 
   if (waterGlasses === 8) {
-    waterMessage.textContent = "YEEEEY AŞKOMMM! 🥳💗 Günlük 2 Litre su hedefini tamamladın! ✨";
+    waterMessage.textContent = "YEEEEY AŞKOMMM! 🥳💗 Günlük takip hedefini tamamladın! ✨";
   } else if (waterGlasses >= 5) {
     waterMessage.textContent = "Çok iyi gidiyorsun Aşkom! Az kaldıı! 💕";
   } else if (waterGlasses > 0) {
@@ -1372,7 +1459,7 @@ function calculateResult() {
     "Senin cilt tipin: " + skinNames[selectedSkin] + " 💗";
   document.getElementById("resultDescription").textContent =
     skinDescriptions[selectedSkin] +
-    " Bu sonuç bilgilendirici bir ön değerlendirmedir.";
+    " Bu sonuç yalnızca eğlenceli ve bilgilendirici bir ön değerlendirmedir; kesin cilt tipi teşhisi değildir.";
 
   quizArea.style.display = "none";
   resultBox.style.display = "block";
