@@ -111,10 +111,10 @@ nav a:hover {
   color:#ff4da6;
 }
 
-/* AÇILIŞ BAŞLIĞI (HERO) */
+/* GİRİŞ EKRANI: KOCAMAN IŞILDA AŞKOM */
 .hero {
-  min-height:620px;
-  padding:85px 7%;
+  min-height:640px;
+  padding:90px 7%;
   display:flex;
   flex-direction:column;
   align-items:center;
@@ -140,8 +140,8 @@ nav a:hover {
 
 .hero h1 {
   font-family:'Playfair Display',serif;
-  font-size:clamp(48px,10vw,108px);
-  line-height:1.15;
+  font-size:clamp(52px,11vw,116px);
+  line-height:1.12;
   color:#d72c87;
   text-shadow:0 0 15px white,0 0 30px #ff8ac8;
 }
@@ -152,10 +152,11 @@ nav a:hover {
 }
 
 .hero p {
-  max-width:700px;
+  max-width:720px;
   margin:25px auto;
   line-height:2;
-  font-size:16px;
+  font-size:16.5px;
+  font-weight:500;
 }
 
 .button {
@@ -667,7 +668,7 @@ footer {
   header {justify-content:center}
   nav {justify-content:center;gap:10px}
   nav a {font-size:10px}
-  .hero {min-height:540px;padding:65px 5%}
+  .hero {min-height:560px;padding:65px 5%}
   section {padding:60px 5%}
   .water-box, .quiz-box {padding:20px}
   .glasses {gap:9px}
@@ -705,12 +706,12 @@ footer {
 
 <main>
 
-<!-- AÇILIŞ BAŞLIĞI (HERO) -->
+<!-- SAYFA GİRİŞİ: KOCAMAN IŞILDA AŞKOM -->
 <div class="hero" id="home">
   <div class="tag">🎀 GÜZELLİĞİNİN IŞILTI NOKTASI 🎀</div>
 
   <h1>
-    PARILDA
+    IŞILDA
     <span>AŞKOM! ✨</span>
   </h1>
 
@@ -721,10 +722,10 @@ footer {
     Hadi başlayalım ✨
   </p>
 
-  <a href="#quiz" class="button">AŞKOLAR DÜNYASINI KEŞFET ♡</a>
+  <a href="#quiz" class="button">CİLT TİPİ TESTİNE GEÇ ♡</a>
 </div>
 
-<!-- 1. HANGİ CİLT TİPİSİN? TESTİ -->
+<!-- 1. CİLT TİPİ TESTİ -->
 <section class="quiz-section" id="quiz">
   <div class="section-title">
     <h2>🎀 Hangi Cilt Tipisin? 🎀</h2>
@@ -823,8 +824,8 @@ footer {
     <div class="card">
       <div class="emoji">🫧</div>
       <h3>Cilt Temizliği</h3>
-      <p>Cilt tipine uygun nazik temizleyicilerle sabah ve akşam cildini yormadan arındır.</p>
-      <a class="button" href="#products" data-jump-cat="cleansers">Temizleyicileri Gör ♡</a>
+      <p>Cilt tipine uygun nazik yüz temizleme jelleriyle sabah ve akşam cildini yormadan arındır.</p>
+      <a class="button" href="#products" data-jump-cat="cleansers">Temizleme Jellerini Gör ♡</a>
     </div>
 
     <div class="card">
@@ -923,11 +924,11 @@ footer {
   </div>
 </section>
 
-<!-- 6. ÜRÜN REHBERİ (5 CİLT TİPİ x 10 TEMİZLEYİCİ + 10 NEMLENDİRİCİ + 10 GÜNEŞ KORUYUCU) -->
+<!-- 6. ÜRÜN REHBERİ (5 CİLT TİPİ x 10 YÜZ TEMİZLEME JELİ + 10 NEMLENDİRİCİ + 10 GÜNEŞ KORUYUCU) -->
 <section class="products-section" id="products">
   <div class="section-title">
     <h2>🎀 Aşkomun Ürün Rehberi 🎀</h2>
-    <p>Her cilt tipi için 10 yüz temizleme jeli, 10 nemlendirici ve 10 güneş koruyucu önerisi!</p>
+    <p>Normal, Kuru, Yağlı, Karma ve Hassas ciltlerin her biri için 10'ar yüz temizleme jeli, nemlendirici ve güneş koruyucu!</p>
   </div>
 
   <p class="products-intro">
@@ -989,7 +990,7 @@ footer {
 <script>
 /* PARILTILAR */
 const glitter = document.getElementById("glitter");
-for (let i = 0; i < 40; i++) {
+for (let i = 0; i < 45; i++) {
   const star = document.createElement("span");
   star.className = "sparkle";
   star.textContent = Math.random() > .5 ? "✦" : "✧";
@@ -997,7 +998,7 @@ for (let i = 0; i < 40; i++) {
   star.style.top = Math.random() * 100 + "%";
   star.style.animationDelay = Math.random() * 4 + "s";
   star.style.animationDuration = (2 + Math.random() * 3) + "s";
-  star.style.fontSize = (10 + Math.random() * 16) + "px";
+  star.style.fontSize = (10 + Math.random() * 17) + "px";
   glitter.appendChild(star);
 }
 
