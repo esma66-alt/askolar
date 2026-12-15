@@ -1,343 +1,604 @@
-
 <!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pembe Işıltı | Güzellik Dünyası</title>
+<title>Pembe Işıltı | Aşkolar Dünyası</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@400;500;600;700;800&display=swap');
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+:root {
+  --pink:#e83e98;
+  --dark-pink:#d92882;
+  --light-pink:#fff0f7;
+  --pale:#fff8fc;
+  --rose:#ffb9dc;
+  --text:#9c2864;
+  --soft:#a65b7f;
+  --white:#fff;
 }
 
-html {
-  scroll-behavior: smooth;
-}
+* {margin:0;padding:0;box-sizing:border-box}
+
+html {scroll-behavior:smooth}
 
 body {
-  font-family: 'Poppins', sans-serif;
-  background: #fff0f7;
-  color: #9c2864;
-  overflow-x: hidden;
+  font-family:'Poppins',sans-serif;
+  background:var(--light-pink);
+  color:var(--text);
+  overflow-x:hidden;
 }
 
-/* HAREKETLİ SİM EFEKTİ */
+button {font-family:inherit;cursor:pointer}
+
 .glitter {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 10;
-  overflow: hidden;
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:50;
+  overflow:hidden;
 }
 
 .sparkle {
-  position: absolute;
-  color: #ffffff;
-  text-shadow: 0 0 8px #ff42a5, 0 0 18px #ff8ac8;
-  animation: sparkle 3s infinite ease-in-out;
-  opacity: 0;
+  position:absolute;
+  color:white;
+  text-shadow:0 0 8px #ff42a5,0 0 18px #ff8ac8;
+  animation:sparkle 3s infinite ease-in-out;
+  opacity:0;
 }
 
 @keyframes sparkle {
-  0%, 100% {
-    opacity: 0;
-    transform: scale(.5) rotate(0deg);
-  }
-  50% {
-    opacity: 1;
-    transform: scale(1.5) rotate(180deg);
-  }
+  0%,100% {opacity:0;transform:scale(.5) rotate(0)}
+  50% {opacity:1;transform:scale(1.5) rotate(180deg)}
 }
 
-/* ÜST MENÜ */
 .topbar {
-  background: linear-gradient(90deg,#d92882,#ff72b5,#d92882);
-  color: white;
-  text-align: center;
-  padding: 13px;
-  font-size: 12px;
-  letter-spacing: 2px;
+  background:linear-gradient(90deg,#d92882,#ff72b5,#d92882);
+  color:white;
+  text-align:center;
+  padding:13px;
+  font-size:12px;
+  letter-spacing:2px;
 }
 
 header {
-  background: rgba(255,250,253,.95);
-  padding: 22px 6%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
-  box-shadow: 0 5px 20px #e83e9820;
-  position: relative;
-  z-index: 20;
+  background:rgba(255,250,253,.96);
+  padding:20px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:15px;
+  box-shadow:0 5px 20px #e83e9820;
+  position:sticky;
+  top:0;
+  z-index:30;
 }
 
 .logo {
-  font-family: 'Playfair Display',serif;
-  color: #e83e98;
-  font-size: 32px;
+  font-family:'Playfair Display',serif;
+  color:var(--pink);
+  font-size:30px;
 }
 
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-}
+nav {display:flex;flex-wrap:wrap;gap:16px}
 
 nav a {
-  color: #a83270;
-  text-decoration: none;
-  font-size: 13px;
-  font-weight: 700;
+  color:#a83270;
+  text-decoration:none;
+  font-size:12px;
+  font-weight:700;
 }
 
-nav a:hover {
-  color: #ff4da6;
-}
+nav a:hover {color:#ff4da6}
 
-/* ANA SAYFA */
 .hero {
-  min-height: 650px;
-  padding: 90px 7%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
+  min-height:650px;
+  padding:90px 7%;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
   background:
-    radial-gradient(circle at 15% 20%,#ffffff 0,transparent 25%),
+    radial-gradient(circle at 15% 20%,#fff 0,transparent 25%),
     radial-gradient(circle at 85% 70%,#ff9bce 0,transparent 30%),
     linear-gradient(135deg,#ffe0ef,#ffb9dc,#fff0f8);
-  position: relative;
 }
 
 .tag {
-  background: white;
-  padding: 12px 25px;
-  border-radius: 40px;
-  color: #e83e98;
-  font-size: 13px;
-  font-weight: bold;
-  letter-spacing: 2px;
-  margin-bottom: 25px;
-  box-shadow: 0 0 20px #ff8ac8;
+  background:white;
+  padding:12px 25px;
+  border-radius:40px;
+  color:var(--pink);
+  font-size:13px;
+  font-weight:bold;
+  letter-spacing:2px;
+  margin-bottom:25px;
+  box-shadow:0 0 20px #ff8ac8;
 }
 
 .hero h1 {
-  font-family: 'Playfair Display',serif;
-  font-size: clamp(48px,10vw,110px);
-  line-height: 1.15;
-  color: #d72c87;
-  text-shadow: 0 0 15px white, 0 0 30px #ff8ac8;
+  font-family:'Playfair Display',serif;
+  font-size:clamp(48px,10vw,110px);
+  line-height:1.15;
+  color:#d72c87;
+  text-shadow:0 0 15px white,0 0 30px #ff8ac8;
 }
 
-.hero h1 span {
-  display: block;
-  color: #ff55a8;
-}
+.hero h1 span {display:block;color:#ff55a8}
 
 .hero p {
-  max-width: 650px;
-  margin: 25px auto;
-  line-height: 2;
-  font-size: 17px;
+  max-width:700px;
+  margin:25px auto;
+  line-height:2;
+  font-size:16px;
 }
 
 .button {
-  display: inline-block;
-  background: linear-gradient(90deg,#df308b,#ff80bd);
-  color: white;
-  padding: 17px 35px;
-  border-radius: 40px;
-  text-decoration: none;
-  font-weight: bold;
-  box-shadow: 0 0 20px #e83e9870;
-  transition: .3s;
+  display:inline-block;
+  background:linear-gradient(90deg,#df308b,#ff80bd);
+  color:white;
+  padding:15px 30px;
+  border:0;
+  border-radius:40px;
+  text-decoration:none;
+  font-weight:bold;
+  box-shadow:0 0 20px #e83e9870;
+  transition:.3s;
 }
 
 .button:hover {
-  transform: translateY(-5px) scale(1.04);
-  box-shadow: 0 0 30px #e83e98;
+  transform:translateY(-4px) scale(1.03);
+  box-shadow:0 0 30px #e83e98;
 }
 
-/* BÖLÜMLER */
-section {
-  padding: 90px 7%;
-}
+section {padding:80px 7%;scroll-margin-top:90px}
 
-.section-title {
-  text-align: center;
-  margin-bottom: 50px;
-}
+.section-title {text-align:center;margin-bottom:35px}
 
 .section-title h2 {
-  font-family: 'Playfair Display',serif;
-  font-size: clamp(38px,6vw,68px);
-  color: #dc398e;
-  text-shadow: 0 0 15px #ffc5e3;
+  font-family:'Playfair Display',serif;
+  font-size:clamp(35px,6vw,60px);
+  color:#dc398e;
+  text-shadow:0 0 15px #ffc5e3;
 }
 
-.section-title p {
-  margin-top: 12px;
-  color: #a65b7f;
+.section-title p {margin-top:12px;color:var(--soft)}
+
+.section-title .small-heart {
+  color:#ff65ad;
+  font-size:22px;
+  margin-top:8px;
 }
 
 /* KARTLAR */
+
 .cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-  gap: 25px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:22px;
 }
 
 .card {
-  background: linear-gradient(145deg,#fff,#fff0f8);
-  border: 2px solid #ffc5e3;
-  border-radius: 28px;
-  padding: 32px 22px;
-  text-align: center;
-  box-shadow: 0 10px 30px #ec91bd35;
-  transition: .3s;
+  background:linear-gradient(145deg,#fff,#fff0f8);
+  border:2px solid #ffc5e3;
+  border-radius:25px;
+  padding:28px 22px;
+  text-align:center;
+  box-shadow:0 10px 30px #ec91bd35;
+  transition:.3s;
 }
 
 .card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 15px 35px #ec91bd70;
+  transform:translateY(-7px);
+  box-shadow:0 15px 35px #ec91bd70;
 }
 
-.emoji {
-  font-size: 55px;
-  margin-bottom: 18px;
-}
+.emoji {font-size:48px;margin-bottom:12px}
 
 .card h3 {
-  color: #e23c91;
-  font-family: 'Playfair Display',serif;
-  font-size: 26px;
-  margin-bottom: 14px;
+  color:#e23c91;
+  font-family:'Playfair Display',serif;
+  font-size:23px;
+  margin-bottom:12px;
 }
 
-.card p {
-  color: #94617b;
-  font-size: 14px;
-  line-height: 1.9;
+.card p {color:#94617b;font-size:13px;line-height:1.9}
+
+/* SU HEDEFİ */
+
+.water-section {background:#fff8fc}
+
+.water-box {
+  max-width:850px;
+  margin:auto;
+  padding:35px;
+  background:white;
+  border:2px solid #ffc5e3;
+  border-radius:28px;
+  box-shadow:0 10px 30px #ec91bd25;
+  text-align:center;
 }
 
-/* PEMBE BANNER */
+.water-box h3 {
+  color:#df368f;
+  font-family:'Playfair Display',serif;
+  font-size:30px;
+  margin-bottom:15px;
+}
+
+.water-box p {line-height:1.9;color:#94617b;font-size:14px}
+
+.water-count {
+  margin:22px 0 8px;
+  color:#dc398e;
+  font-size:25px;
+  font-weight:800;
+}
+
+.water-track {
+  height:14px;
+  background:#ffe4f1;
+  border-radius:20px;
+  overflow:hidden;
+  margin:15px 0 25px;
+}
+
+.water-fill {
+  height:100%;
+  width:0;
+  background:linear-gradient(90deg,#ff79ba,#df308b);
+  border-radius:20px;
+  transition:.4s;
+}
+
+.glasses {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+  max-width:440px;
+  margin:25px auto;
+}
+
+.glass {
+  border:2px solid #ffc5e3;
+  background:#fff7fb;
+  border-radius:15px;
+  min-height:85px;
+  color:#e83e98;
+  font-size:30px;
+  transition:.25s;
+}
+
+.glass span {display:block;font-size:11px;font-weight:700}
+
+.glass.active {
+  background:#ffb9dc;
+  border-color:#df308b;
+  transform:translateY(-4px);
+  box-shadow:0 5px 15px #e83e9840;
+}
+
+.water-message {
+  min-height:30px;
+  color:#d92882;
+  font-weight:700;
+  margin:15px 0;
+}
+
+.reset-button {
+  border:1px solid #e83e98;
+  background:white;
+  color:#d92882;
+  border-radius:25px;
+  padding:10px 22px;
+  margin-top:10px;
+}
+
+/* TEST */
+
+.quiz-section {
+  background:linear-gradient(135deg,#ffe2f0,#fff5fa);
+}
+
+.quiz-box {
+  max-width:850px;
+  margin:auto;
+  background:white;
+  padding:30px;
+  border:2px solid #ffc5e3;
+  border-radius:25px;
+  box-shadow:0 10px 30px #ec91bd30;
+}
+
+.quiz-intro {text-align:center;line-height:1.9;margin-bottom:25px;color:#94617b}
+
+.quiz-progress {
+  height:9px;
+  background:#ffe4f1;
+  border-radius:20px;
+  overflow:hidden;
+  margin-bottom:25px;
+}
+
+.quiz-progress-fill {
+  height:100%;
+  width:0;
+  background:linear-gradient(90deg,#ff79ba,#df308b);
+  transition:.3s;
+}
+
+.question-number {
+  color:#e83e98;
+  font-weight:800;
+  font-size:13px;
+  margin-bottom:10px;
+}
+
+.question-text {
+  color:#a83270;
+  font-family:'Playfair Display',serif;
+  font-size:24px;
+  margin-bottom:20px;
+}
+
+.answers {display:grid;gap:12px}
+
+.answer {
+  text-align:left;
+  border:1px solid #ffc5e3;
+  background:#fff8fc;
+  color:#94617b;
+  padding:15px 18px;
+  border-radius:14px;
+  transition:.2s;
+  font-size:14px;
+}
+
+.answer:hover,.answer.selected {
+  background:#ffe0ef;
+  border-color:#e83e98;
+  color:#d92882;
+}
+
+.quiz-controls {
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  margin-top:25px;
+  flex-wrap:wrap;
+}
+
+.quiz-result {
+  display:none;
+  text-align:center;
+  background:#fff0f7;
+  border:2px solid #ffc5e3;
+  border-radius:20px;
+  padding:25px;
+  margin-top:25px;
+}
+
+.quiz-result h3 {
+  color:#df368f;
+  font-family:'Playfair Display',serif;
+  font-size:30px;
+  margin-bottom:10px;
+}
+
+.quiz-result p {line-height:1.8;color:#94617b}
+
+.result-button {
+  margin-top:18px;
+  border:0;
+  border-radius:25px;
+  background:#df368f;
+  color:white;
+  padding:12px 22px;
+}
+
+/* BAKIM ALANLARI */
+
+.care-section {background:#fff8fc}
+
+.care-card {
+  background:white;
+  border:2px solid #ffc5e3;
+  border-radius:25px;
+  padding:30px;
+  text-align:center;
+  box-shadow:0 8px 25px #ec91bd25;
+}
+
+.care-card .emoji {font-size:45px}
+
+.care-card h3 {
+  font-family:'Playfair Display',serif;
+  color:#e23c91;
+  font-size:24px;
+  margin:10px 0;
+}
+
+.care-card p {font-size:13px;line-height:1.9;color:#94617b}
+
+.care-card a {
+  display:inline-block;
+  margin-top:15px;
+  color:#d92882;
+  font-weight:700;
+  text-decoration:none;
+}
+
+/* ÜRÜN SONUÇLARI */
+
+.products-section {
+  background:linear-gradient(135deg,#ffe2f0,#fff7fb);
+}
+
+.products-intro {
+  text-align:center;
+  color:#94617b;
+  line-height:1.9;
+  margin:-15px auto 30px;
+  max-width:750px;
+  font-size:14px;
+}
+
+.product-result-title {
+  text-align:center;
+  color:#d92882;
+  font-family:'Playfair Display',serif;
+  font-size:30px;
+  margin:20px 0;
+}
+
+.product-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:18px;
+}
+
+.product-card {
+  background:white;
+  border:2px solid #ffc5e3;
+  border-radius:20px;
+  padding:15px;
+  box-shadow:0 7px 22px #ec91bd25;
+  transition:.25s;
+  display:flex;
+  flex-direction:column;
+}
+
+.product-card:hover {transform:translateY(-5px)}
+
+.product-image {
+  width:100%;
+  height:180px;
+  object-fit:contain;
+  background:#fff8fc;
+  border-radius:14px;
+  padding:10px;
+}
+
+.product-placeholder {
+  height:180px;
+  background:linear-gradient(135deg,#fff0f7,#ffe0ef);
+  border-radius:14px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  color:#e83e98;
+  font-size:48px;
+}
+
+.product-placeholder span {font-size:11px;margin-top:8px}
+
+.product-card h4 {
+  color:#d92882;
+  font-size:14px;
+  line-height:1.6;
+  margin:14px 0 8px;
+}
+
+.product-price {
+  color:#a83270;
+  font-weight:800;
+  font-size:14px;
+  margin-bottom:8px;
+}
+
+.product-card small {
+  color:#a65b7f;
+  font-size:11px;
+  line-height:1.6;
+}
+
+.product-link {
+  display:block;
+  text-align:center;
+  margin-top:auto;
+  padding:10px;
+  background:#ffe0ef;
+  color:#d92882;
+  border-radius:20px;
+  text-decoration:none;
+  font-size:12px;
+  font-weight:700;
+  margin-top:12px;
+}
+
+.product-note {
+  text-align:center;
+  color:#94617b;
+  font-size:12px;
+  line-height:1.8;
+  margin:25px auto 0;
+  max-width:800px;
+}
+
+/* BANNER */
+
 .banner {
-  text-align: center;
-  padding: 90px 7%;
-  background: linear-gradient(120deg,#d92882,#ff9bca,#e83e98);
-  color: white;
-  position: relative;
-  overflow: hidden;
+  text-align:center;
+  padding:80px 7%;
+  background:linear-gradient(120deg,#d92882,#ff9bca,#e83e98);
+  color:white;
 }
 
 .banner h2 {
-  font-family: 'Playfair Display',serif;
-  font-size: clamp(40px,7vw,78px);
-  text-shadow: 0 0 20px white;
+  font-family:'Playfair Display',serif;
+  font-size:clamp(38px,7vw,72px);
+  text-shadow:0 0 20px white;
 }
 
-.banner p {
-  margin-top: 20px;
-  line-height: 2;
-}
-
-/* BAKIM RUTİNİ */
-.routine {
-  background: #fff8fc;
-}
-
-.routine-list {
-  max-width: 750px;
-  margin: auto;
-}
-
-.routine-item {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-  background: white;
-  padding: 24px;
-  margin-bottom: 17px;
-  border-radius: 22px;
-  border: 1px solid #ffd2e8;
-  box-shadow: 0 5px 25px #e83e9820;
-}
-
-.number {
-  color: #e83e98;
-  font-size: 28px;
-  font-weight: 800;
-}
-
-.routine-item h3 {
-  margin-bottom: 6px;
-  color: #d93688;
-}
-
-.routine-item p {
-  color: #98617e;
-  font-size: 14px;
-  line-height: 1.8;
-}
+.banner p {margin-top:18px;line-height:2}
 
 /* İLETİŞİM */
+
 .contact {
-  text-align: center;
-  background: linear-gradient(135deg,#ffe2f0,#fff5fa);
+  text-align:center;
+  background:linear-gradient(135deg,#ffe2f0,#fff5fa);
 }
 
 .contact h2 {
-  font-family: 'Playfair Display',serif;
-  font-size: clamp(38px,7vw,70px);
-  color: #df368f;
-  text-shadow: 0 0 15px #ffc5e3;
+  font-family:'Playfair Display',serif;
+  font-size:clamp(38px,7vw,65px);
+  color:#df368f;
 }
 
-.contact p {
-  margin: 20px auto;
-  line-height: 2;
-}
+.contact p {margin:20px auto;line-height:2}
 
 footer {
-  background: #d93688;
-  color: white;
-  text-align: center;
-  padding: 30px 15px;
-  font-size: 13px;
+  background:#d93688;
+  color:white;
+  text-align:center;
+  padding:28px 15px;
+  font-size:13px;
 }
 
 @media(max-width:600px) {
-  header {
-    justify-content: center;
-  }
-
-  nav {
-    justify-content: center;
-    gap: 12px;
-  }
-
-  .hero {
-    min-height: 550px;
-    padding: 65px 5%;
-  }
-
-  section {
-    padding: 60px 5%;
-  }
+  header {justify-content:center}
+  nav {justify-content:center;gap:11px}
+  nav a {font-size:10px}
+  .hero {min-height:560px;padding:65px 5%}
+  section {padding:60px 5%}
+  .water-box,.quiz-box {padding:20px}
+  .glasses {gap:9px}
+  .glass {min-height:72px;font-size:25px}
+  .question-text {font-size:21px}
+  .product-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .product-card {padding:10px}
+  .product-image,.product-placeholder {height:130px}
+  .product-card h4 {font-size:12px}
 }
 </style>
 </head>
 
 <body>
 
-<!-- SİM VE PARILTI TANECİKLERİ -->
 <div class="glitter" id="glitter"></div>
 
 <div class="topbar">
@@ -346,40 +607,46 @@ footer {
 
 <header>
   <div class="logo">♡ Pembe Işıltı</div>
-
   <nav>
     <a href="#home">ANASAYFA</a>
-    <a href="#care">CİLT BAKIMI</a>
-    <a href="#routine">BAKIM RUTİNİ</a>
+    <a href="#water">SU HEDEFİ</a>
+    <a href="#quiz">CİLT TESTİ</a>
+    <a href="#care">BAKIM KÖŞESİ</a>
+    <a href="#products">ÜRÜNLER</a>
     <a href="#contact">İLETİŞİM</a>
   </nav>
 </header>
 
 <main>
 
+<!-- ANA SAYFA -->
+
 <div class="hero" id="home">
   <div class="tag">🎀 GÜZELLİĞİNİN IŞILTI NOKTASI 🎀</div>
 
   <h1>
     IŞILDA
-    <span>GÜZELİM! ✨</span>
+    <span>AŞKOM! ✨</span>
   </h1>
 
   <p>
-    Cildine sevgi, hayatına ışıltı kat!
-    En güzel cilt bakım önerileri, güzellik sırları
-    ve kendine ayıracağın özel anlar burada.
-    Çünkü sen ışıldamayı hak ediyorsun! 💗
+    Cildin kurumuş mu? Eskisi gibi parlamıyor mu?
+    Hiç sorun yokk AŞKOLAR bu yüzden var.
+    Cildine ışıltı katmaya hazır mısııınnn?
+    Hadi başlayalım ✨
   </p>
 
-  <a href="#care" class="button">GÜZELLİK DÜNYASINI KEŞFET ♡</a>
+  <a href="#care" class="button">AŞKOLAR DÜNYASINI KEŞFET ♡</a>
 </div>
 
-<section id="care">
 
+<!-- GÜZELLİK KÖŞESİ -->
+
+<section id="care">
   <div class="section-title">
     <h2>♡ Güzellik Köşemiz ♡</h2>
-    <p>Cildimize sevgiyle baktığımız özel köşemiz!</p>
+    <p>Cildimize sevgiyle bakmamız için yapmamız gerekenlerle başlayalım.</p>
+    <div class="small-heart">♡ ✧ ♡</div>
   </div>
 
   <div class="cards">
@@ -387,29 +654,218 @@ footer {
     <div class="card">
       <div class="emoji">🫧</div>
       <h3>Cilt Temizliği</h3>
-      <p>Cildine uygun nazik temizleyicilerle bakımına güzel bir başlangıç yap.</p>
+      <p>Cilt tipine uygun nazik temizleyicilerle bakımına güzel bir başlangıç yap.</p>
+      <a class="button" href="#products">Ürünleri Keşfet ♡</a>
     </div>
 
     <div class="card">
       <div class="emoji">💧</div>
       <h3>Nemlendirme</h3>
       <p>Cildinin ihtiyacına uygun nemlendiricilerle yumuşak bir his yakala.</p>
+      <a class="button" href="#moisture">Bakım Önerileri ♡</a>
     </div>
 
     <div class="card">
       <div class="emoji">☀️</div>
       <h3>Güneş Koruması</h3>
       <p>Günlük bakımında güneş koruyucunu kullanmayı unutma.</p>
-    </div>
-
-    <div class="card">
-      <div class="emoji">🎀</div>
-      <h3>Kendine Zaman Ayır</h3>
-      <p>Kendini sev, dinlen ve güzelliğinin tadını çıkar!</p>
+      <a class="button" href="#sun">Korunmayı Öğren ♡</a>
     </div>
 
   </div>
 </section>
+
+
+<!-- SU HEDEFİ -->
+
+<section class="water-section" id="water">
+
+  <div class="section-title">
+    <h2>💧 Su Hedefimiz 💧</h2>
+    <p>Minik minik iç, ışıl ışıl parılda Aşkom!</p>
+  </div>
+
+  <div class="water-box">
+
+    <h3>Bugünkü Su Hedefin 🥤</h3>
+
+    <p>
+      Kusursuz bir cilt istiyorsak önce cildimizin nem
+      dengesini oluşturmalıyız. Yetişkin bir insan için
+      günde 2 Litre su genel bir takip hedefi olabilir.
+      İlk hedefin bu Aşkom! 💗
+    </p>
+
+    <div class="water-count" id="waterCount">0 / 8 Bardak</div>
+
+    <div class="water-track">
+      <div class="water-fill" id="waterFill"></div>
+    </div>
+
+    <p>Her bardak 250 ml. Bir bardağa bastığında hedefin dolmaya başlayacak!</p>
+
+    <div class="glasses" id="glasses">
+      <button class="glass" data-glass="0">🥛<span>1. Bardak</span></button>
+      <button class="glass" data-glass="1">🥛<span>2. Bardak</span></button>
+      <button class="glass" data-glass="2">🥛<span>3. Bardak</span></button>
+      <button class="glass" data-glass="3">🥛<span>4. Bardak</span></button>
+      <button class="glass" data-glass="4">🥛<span>5. Bardak</span></button>
+      <button class="glass" data-glass="5">🥛<span>6. Bardak</span></button>
+      <button class="glass" data-glass="6">🥛<span>7. Bardak</span></button>
+      <button class="glass" data-glass="7">🥛<span>8. Bardak</span></button>
+    </div>
+
+    <div class="water-message" id="waterMessage">
+      Hadi Aşkom, ilk bardağını iç! 💗
+    </div>
+
+    <button class="reset-button" id="resetWater">Günü Sıfırla ↻</button>
+
+    <p style="font-size:11px;margin-top:18px">
+      ♡ Bu bölüm örnek bir takip hedefidir. Su ihtiyacı yaşa,
+      aktiviteye, hava koşullarına ve sağlık durumuna göre değişebilir.
+    </p>
+
+  </div>
+</section>
+
+
+<!-- CİLT TİPİ TESTİ -->
+
+<section class="quiz-section" id="quiz">
+
+  <div class="section-title">
+    <h2>🎀 Hangi Cilt Tipisin? 🎀</h2>
+    <p>Aşkom, cildini biraz tanıyalım!</p>
+  </div>
+
+  <div class="quiz-box">
+
+    <p class="quiz-intro">
+      8 küçük soruyu cevapla, cildinin hangi tipe daha
+      yakın olduğunu birlikte keşfedelim. Her soruda
+      sana en uygun seçeneği işaretle. 💗
+    </p>
+
+    <div class="quiz-progress">
+      <div class="quiz-progress-fill" id="quizProgress"></div>
+    </div>
+
+    <div id="quizArea">
+      <div class="question-number" id="questionNumber">SORU 1 / 8</div>
+      <div class="question-text" id="questionText"></div>
+      <div class="answers" id="answers"></div>
+
+      <div class="quiz-controls">
+        <button class="reset-button" id="previousQuestion">← Geri</button>
+        <button class="button" id="nextQuestion">İleri →</button>
+      </div>
+    </div>
+
+    <div class="quiz-result" id="quizResult">
+      <div style="font-size:45px">🎀💗✨</div>
+      <h3 id="resultTitle"></h3>
+      <p id="resultDescription"></p>
+      <button class="result-button" id="showProducts">Cilt Tipime Uygun Ürünleri Gör ♡</button>
+      <button class="reset-button" id="restartQuiz">Testi Yeniden Çöz ↻</button>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- NEMLENDİRME -->
+
+<section id="moisture" class="care-section">
+  <div class="section-title">
+    <h2>💧 Nemlendirme Köşesi</h2>
+    <p>Cildine ihtiyacı olan nemi vermeyi unutma Aşkom!</p>
+  </div>
+
+  <div class="cards">
+    <div class="care-card">
+      <div class="emoji">🧴</div>
+      <h3>Doğru Nemlendirici</h3>
+      <p>Cilt tipine uygun, cildini rahatsız etmeyen bir nemlendirici seç. Kuru ciltler daha yoğun, yağlı ciltler daha hafif dokuları tercih edebilir.</p>
+    </div>
+
+    <div class="care-card">
+      <div class="emoji">💗</div>
+      <h3>Düzenli Bakım</h3>
+      <p>Temizleme sonrasında nemlendirici kullanmak cildin nemini korumaya yardımcı olur.</p>
+    </div>
+
+    <div class="care-card">
+      <div class="emoji">✨</div>
+      <h3>Az Ama Öz</h3>
+      <p>Bir anda çok fazla ürün kullanmak yerine cildinin tolere ettiği basit bir rutin oluştur.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- GÜNEŞ KORUMASI -->
+
+<section id="sun" class="care-section" style="background:#fff0f7">
+  <div class="section-title">
+    <h2>☀️ Güneş Koruması</h2>
+    <p>Güneşli günlerde de bulutlu günlerde de cildini unutma!</p>
+  </div>
+
+  <div class="cards">
+    <div class="care-card">
+      <div class="emoji">🌞</div>
+      <h3>SPF 30–50+</h3>
+      <p>Geniş spektrumlu SPF 30 veya üzeri güneş koruyucuyu günlük bakımına ekle.</p>
+    </div>
+
+    <div class="care-card">
+      <div class="emoji">🧴</div>
+      <h3>Yenilemeyi Unutma</h3>
+      <p>Dışarıda uzun süre kalıyorsan yaklaşık iki saatte bir ve yüzme veya terleme sonrasında tekrar uygula.</p>
+    </div>
+
+    <div class="care-card">
+      <div class="emoji">🧢</div>
+      <h3>Ekstra Koruma</h3>
+      <p>Şapka, gölge ve koruyucu giysilerle güneşten korunmanı destekle.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ÜRÜN ÖNERİLERİ -->
+
+<section class="products-section" id="products">
+
+  <div class="section-title">
+    <h2>🎀 Aşkomun Ürün Rehberi 🎀</h2>
+    <p>Cilt tipine göre seçilmiş yüz temizleme jelleri!</p>
+  </div>
+
+  <p class="products-intro">
+    Önce cilt tipini belirle, sonra sana uygun ürünleri
+    incele. Her cilt aynı değildir; önemli olan cildinin
+    ihtiyaçlarına uygun ve onu rahatsız etmeyen bir ürün seçmek. 💗
+  </p>
+
+  <div id="productHeading" class="product-result-title">
+    Henüz cilt tipini seçmedin ♡
+  </div>
+
+  <div id="productGrid" class="product-grid"></div>
+
+  <p class="product-note">
+    ♡ Ürün fiyatları ve stokları mağazaya göre değişebilir.
+    Fiyatı belirtilmeyen ürünlerde güncel fiyatı mağazadan kontrol et.
+    Ürün seçmeden önce içerik listesini kontrol etmeyi ve mümkünse
+    küçük bir bölgede denemeyi unutma. Bu liste kişisel ürün
+    tavsiyesi veya dermatolojik teşhis yerine geçmez.
+  </p>
+
+</section>
+
 
 <div class="banner">
   <h2>KENDİNİ SEV, IŞILDA! 💗</h2>
@@ -420,41 +876,6 @@ footer {
   </p>
 </div>
 
-<section class="routine" id="routine">
-
-  <div class="section-title">
-    <h2>Günlük Cilt Bakım Rutinimiz</h2>
-    <p>Güzel bir bakım için küçük adımlar ♡</p>
-  </div>
-
-  <div class="routine-list">
-
-    <div class="routine-item">
-      <div class="number">01</div>
-      <div>
-        <h3>Temizle 🫧</h3>
-        <p>Cilt tipine uygun nazik bir temizleyici kullan.</p>
-      </div>
-    </div>
-
-    <div class="routine-item">
-      <div class="number">02</div>
-      <div>
-        <h3>Nemlendir 💧</h3>
-        <p>Cildinin ihtiyacına uygun nemlendirici uygula.</p>
-      </div>
-    </div>
-
-    <div class="routine-item">
-      <div class="number">03</div>
-      <div>
-        <h3>Koru ☀️</h3>
-        <p>Sabahları güneş koruyucunu uygulamayı unutma.</p>
-      </div>
-    </div>
-
-  </div>
-</section>
 
 <section class="contact" id="contact">
   <h2>Birlikte Işıldayalım! 💌</h2>
@@ -463,10 +884,7 @@ footer {
     <br>
     bizimle paylaşmak istediğin bir şey var mı?
   </p>
-
-  <a class="button" href="mailto:hello@example.com">
-    BİZE ULAŞ ♡
-  </a>
+  <a class="button" href="mailto:hello@example.com">BİZE ULAŞ ♡</a>
 </section>
 
 </main>
@@ -475,23 +893,653 @@ footer {
   ♡ PEMBE IŞILTI © 2026 | Sevgiyle ve ışıltıyla hazırlandı ✨
 </footer>
 
+
 <script>
-// HAREKETLİ SİM OLUŞTURMA
+
+/* PARILTILAR */
+
 const glitter = document.getElementById("glitter");
 
 for (let i = 0; i < 45; i++) {
   const star = document.createElement("span");
   star.className = "sparkle";
-  star.textContent = Math.random() > 0.5 ? "✦" : "✧";
-
+  star.textContent = Math.random() > .5 ? "✦" : "✧";
   star.style.left = Math.random() * 100 + "%";
   star.style.top = Math.random() * 100 + "%";
   star.style.animationDelay = Math.random() * 4 + "s";
   star.style.animationDuration = (2 + Math.random() * 3) + "s";
   star.style.fontSize = (10 + Math.random() * 17) + "px";
-
   glitter.appendChild(star);
 }
+
+
+/* SU HEDEFİ */
+
+let waterGlasses = 0;
+
+try {
+  waterGlasses = Math.min(8,Math.max(0,Number(localStorage.getItem("pinkWater") || 0)));
+} catch(e) {}
+
+const glassButtons = document.querySelectorAll(".glass");
+const waterCount = document.getElementById("waterCount");
+const waterFill = document.getElementById("waterFill");
+const waterMessage = document.getElementById("waterMessage");
+
+function updateWater() {
+  glassButtons.forEach((glass,index) => {
+    glass.classList.toggle("active",index < waterGlasses);
+    glass.innerHTML = index < waterGlasses
+      ? '💗<span>' + (index + 1) + '. Bardak</span>'
+      : '🥛<span>' + (index + 1) + '. Bardak</span>';
+  });
+
+  waterCount.textContent = waterGlasses + " / 8 Bardak  •  " + (waterGlasses * 250) + " ml";
+  waterFill.style.width = (waterGlasses / 8 * 100) + "%";
+
+  if(waterGlasses === 8) {
+    waterMessage.textContent = "YEEEEY AŞKOMMM! 🥳💗 Günlük takip hedefini tamamladın! ✨";
+  } else if(waterGlasses >= 5) {
+    waterMessage.textContent = "Çok iyi gidiyorsun Aşkom! Az kaldıı! 💕";
+  } else if(waterGlasses > 0) {
+    waterMessage.textContent = "Harikasın! Bir bardak daha içelim mi? 🥰";
+  } else {
+    waterMessage.textContent = "Hadi Aşkom, ilk bardağını iç! 💗";
+  }
+
+  try {
+    localStorage.setItem("pinkWater",waterGlasses);
+  } catch(e) {}
+}
+
+glassButtons.forEach((glass,index) => {
+  glass.addEventListener("click",() => {
+    if(index < waterGlasses) {
+      waterGlasses = index;
+    } else {
+      waterGlasses = index + 1;
+    }
+    updateWater();
+  });
+});
+
+document.getElementById("resetWater").addEventListener("click",() => {
+  waterGlasses = 0;
+  updateWater();
+});
+
+updateWater();
+
+
+/* CİLT TESTİ */
+
+const questions = [
+  {
+    q:"1. Sabah uyandığında cildin genellikle nasıl hissedilir?",
+    a:[
+      ["Dengeli, ne çok yağlı ne çok kuru","normal"],
+      ["Gergin ve kuru","dry"],
+      ["Parlak ve yağlı","oily"],
+      ["Alın ve burnum yağlı, yanaklarım normal veya kuru","combination"],
+      ["Kolayca kızarır veya rahatsız olur","sensitive"]
+    ]
+  },
+  {
+    q:"2. Gün içinde yüzünün hangi bölgesi daha çok parlar?",
+    a:[
+      ["Belirgin bir parlama olmaz","normal"],
+      ["Neredeyse hiç parlama olmaz, kuruluk hissederim","dry"],
+      ["Yüzümün çoğu parlar","oily"],
+      ["Daha çok alın, burun ve çenem parlar","combination"],
+      ["Parlamadan çok kızarıklık ve rahatsızlık yaşarım","sensitive"]
+    ]
+  },
+  {
+    q:"3. Yüzünü yıkadıktan sonra ne hissedersin?",
+    a:[
+      ["Rahat ve dengeli hissederim","normal"],
+      ["Gerginlik ve kuruluk hissederim","dry"],
+      ["Kısa sürede tekrar yağlanırım","oily"],
+      ["Yanaklarım gerilir ama T bölgem normal kalır","combination"],
+      ["Yanma, batma veya kızarıklık hissedebilirim","sensitive"]
+    ]
+  },
+  {
+    q:"4. Gözeneklerin en çok nasıl görünür?",
+    a:[
+      ["Çok belirgin değildir","normal"],
+      ["Küçük ve pek görünmez","dry"],
+      ["Özellikle burun ve yanaklarda belirgindir","oily"],
+      ["T bölgemde belirgin, yanaklarda daha küçüktür","combination"],
+      ["Kolay kızaran bölgelerim vardır","sensitive"]
+    ]
+  },
+  {
+    q:"5. Cildinde pullanma veya kuruluk yaşar mısın?",
+    a:[
+      ["Nadiren","normal"],
+      ["Sık sık","dry"],
+      ["Çok nadir, genellikle yağlıdır","oily"],
+      ["Daha çok yanaklarımda","combination"],
+      ["Yeni ürünlerde kızarıklık ve hassasiyet olabilir","sensitive"]
+    ]
+  },
+  {
+    q:"6. Sivilce ve siyah nokta durumun nasıl?",
+    a:[
+      ["Ara sıra küçük sivilceler çıkar","normal"],
+      ["Çok nadir çıkar","dry"],
+      ["Sık sık sivilce ve siyah nokta yaşarım","oily"],
+      ["Daha çok T bölgemde oluşur","combination"],
+      ["Bazı ürünler cildimi tahriş edebilir","sensitive"]
+    ]
+  },
+  {
+    q:"7. Yeni bir cilt bakım ürünü kullandığında ne olur?",
+    a:[
+      ["Genellikle sorun yaşamam","normal"],
+      ["Bazen kuruluk hissederim","dry"],
+      ["Bazen daha fazla yağlanırım","oily"],
+      ["Bazı bölgelerim iyi tolere ederken bazıları etmez","combination"],
+      ["Kızarıklık, kaşıntı veya yanma yaşayabilirim","sensitive"]
+    ]
+  },
+  {
+    q:"8. Gün sonunda cildini en iyi hangi ifade anlatır?",
+    a:[
+      ["Dengeli ve konforlu","normal"],
+      ["Kuru, mat ve gergin","dry"],
+      ["Parlak ve yağlı","oily"],
+      ["Bazı bölgeleri yağlı, bazı bölgeleri kuru","combination"],
+      ["Hassas, kolay kızaran ve çabuk rahatsız olan","sensitive"]
+    ]
+  }
+];
+
+const skinNames = {
+  normal:"Normal Cilt",
+  dry:"Kuru Cilt",
+  oily:"Yağlı Cilt",
+  combination:"Karma Cilt",
+  sensitive:"Hassas Cilt"
+};
+
+const skinDescriptions = {
+  normal:"Cildin genel olarak dengeli görünüyor. Nazik temizlik ve düzenli nemlendirme ile bu dengeyi korumaya odaklanabilirsin.",
+  dry:"Cildin kuruluğa ve gerginliğe yatkın olabilir. Nazik, nemlendirici özellikli temizleyiciler tercih edebilirsin.",
+  oily:"Cildin yağlanmaya yatkın olabilir. Cildini aşırı kurutmadan temizleyen nazik ürünlere yönelebilirsin.",
+  combination:"Cildinin bazı bölgeleri yağlı, bazı bölgeleri kuru olabilir. Dengeli ve nazik bir bakım rutini tercih edebilirsin.",
+  sensitive:"Cildin hassasiyete yatkın olabilir. Parfümsüz, nazik formülleri tercih etmek ve yeni ürünleri dikkatli denemek iyi olabilir."
+};
+
+let currentQuestion = 0;
+let answers = Array(questions.length).fill(null);
+let finalSkin = null;
+
+const questionNumber = document.getElementById("questionNumber");
+const questionText = document.getElementById("questionText");
+const answersBox = document.getElementById("answers");
+const progress = document.getElementById("quizProgress");
+const resultBox = document.getElementById("quizResult");
+const quizArea = document.getElementById("quizArea");
+
+function renderQuestion() {
+  const q = questions[currentQuestion];
+
+  questionNumber.textContent = "SORU " + (currentQuestion + 1) + " / " + questions.length;
+  questionText.textContent = q.q;
+  progress.style.width = ((currentQuestion / questions.length) * 100) + "%";
+
+  answersBox.innerHTML = "";
+
+  q.a.forEach((answer,index) => {
+    const btn = document.createElement("button");
+    btn.className = "answer";
+    btn.textContent = String.fromCharCode(65 + index) + ") " + answer[0];
+
+    if(answers[currentQuestion] === answer[1]) {
+      btn.classList.add("selected");
+    }
+
+    btn.addEventListener("click",() => {
+      answers[currentQuestion] = answer[1];
+      renderQuestion();
+    });
+
+    answersBox.appendChild(btn);
+  });
+
+  document.getElementById("previousQuestion").style.visibility =
+    currentQuestion === 0 ? "hidden" : "visible";
+
+  document.getElementById("nextQuestion").textContent =
+    currentQuestion === questions.length - 1 ? "Sonucu Gör 💗" : "İleri →";
+}
+
+function calculateResult() {
+  const scores = {
+    normal:0,
+    dry:0,
+    oily:0,
+    combination:0,
+    sensitive:0
+  };
+
+  answers.forEach(answer => {
+    if(answer) scores[answer]++;
+  });
+
+  const highest = Math.max(...Object.values(scores));
+  const winners = Object.keys(scores).filter(key => scores[key] === highest);
+
+  finalSkin = winners[0];
+
+  document.getElementById("resultTitle").textContent =
+    "Senin cilt tipin: " + skinNames[finalSkin] + " 💗";
+
+  document.getElementById("resultDescription").textContent =
+    skinDescriptions[finalSkin] +
+    " Bu sonuç yalnızca eğlenceli ve bilgilendirici bir ön değerlendirmedir; kesin cilt tipi teşhisi değildir.";
+
+  quizArea.style.display = "none";
+  resultBox.style.display = "block";
+  progress.style.width = "100%";
+
+  document.getElementById("productHeading").textContent =
+    "🎀 " + skinNames[finalSkin] + " İçin Ürünler 🎀";
+
+  renderProducts(finalSkin);
+}
+
+document.getElementById("nextQuestion").addEventListener("click",() => {
+  if(!answers[currentQuestion]) {
+    alert("Aşkom, önce bir cevap seçmelisin! 💗");
+    return;
+  }
+
+  if(currentQuestion < questions.length - 1) {
+    currentQuestion++;
+    renderQuestion();
+  } else {
+    calculateResult();
+  }
+});
+
+document.getElementById("previousQuestion").addEventListener("click",() => {
+  if(currentQuestion > 0) {
+    currentQuestion--;
+    renderQuestion();
+  }
+});
+
+document.getElementById("restartQuiz").addEventListener("click",() => {
+  currentQuestion = 0;
+  answers = Array(questions.length).fill(null);
+  finalSkin = null;
+  quizArea.style.display = "block";
+  resultBox.style.display = "none";
+  progress.style.width = "0";
+  renderQuestion();
+});
+
+document.getElementById("showProducts").addEventListener("click",() => {
+  document.getElementById("products").scrollIntoView({behavior:"smooth"});
+});
+
+renderQuestion();
+
+
+/* ÜRÜN LİSTELERİ */
+
+const products = {
+
+normal: [
+  {
+    name:"Vichy Pureté Thermale Fresh Cilt Temizleyici Jel",
+    price:"Yaklaşık 579 TL",
+    img:"https://resources.sears.com.mx/medios-plazavip/fotos/productos_sears1/original/3111393.jpg",
+    note:"Tüm cilt tipleri için sunulan ferah temizleme jeli."
+  },
+  {
+    name:"Bioderma Sensibio Foaming Gel",
+    price:"Yaklaşık 599 TL",
+    img:"https://beautysense.ca/media/catalog/product/_/4/_40330___bio_sensibio_gel_moussant___28727_.png.jpeg?canvas=900%3A900&fit=bounds&height=900&optimize=medium&width=900",
+    note:"Hassas ve normal ciltler için nazik temizleme."
+  },
+  {
+    name:"La Roche-Posay Toleriane Nemlendirme Etkili Temizleyici",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"",
+    note:"Nazik temizleyici arayanlar için."
+  },
+  {
+    name:"CeraVe Normal ve Kuruya Dönük Ciltler İçin Nemlendiren Temizleyici",
+    price:"Yaklaşık 892 TL",
+    img:"https://ipharmacy.co.nz/cdn/shop/files/ceravehydratingcleanser473.png?v=1758586489&width=1445",
+    note:"Seramid ve hyalüronik asit içeren nemlendirici temizleyici."
+  },
+  {
+    name:"Hada Labo Tokyo Arındırıcı Yüz Temizleme Jeli",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"",
+    note:"Ürün boyutuna ve satıcıya göre fiyat değişebilir."
+  },
+  {
+    name:"Simple Kind To Skin Refreshing Facial Wash",
+    price:"Yaklaşık 225 TL",
+    img:"",
+    note:"Günlük nazik temizleme alternatifi."
+  },
+  {
+    name:"Sebamed Likit Yüz ve Vücut Temizleyici",
+    price:"Yaklaşık 634 TL",
+    img:"",
+    note:"Yüz ve vücut temizliğinde kullanılabilen seçenek."
+  },
+  {
+    name:"Cetaphil Gentle Skin Cleanser",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"",
+    note:"Nazik temizleme isteyenler için alternatif."
+  },
+  {
+    name:"Avène Tolérance Extremely Gentle Cleanser",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"",
+    note:"Hassasiyet yaşayan ciltler için nazik bakım alternatifi."
+  },
+  {
+    name:"Bioderma Hydrabio Gel Moussant",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"",
+    note:"Nem odaklı temizleme alternatifi."
+  }
+],
+
+dry: [
+  {
+    name:"CeraVe Nemlendiren Temizleyici",
+    price:"Yaklaşık 892 TL",
+    img:"https://ipharmacy.co.nz/cdn/shop/files/ceravehydratingcleanser473.png?v=1758586489&width=1445",
+    note:"Seramid ve hyalüronik asit içeren temizleyici."
+  },
+  {
+    name:"Bioderma Atoderm Intensive Foaming Gel",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"",
+    note:"Kuru ve çok kuru ciltler için temizleme alternatifi."
+  },
+  {
+    name:"La Roche-Posay Toleriane Caring Wash",
+    price:"Yaklaşık 1.056 TL",
+    img:"",
+    note:"Nazik temizleme ve konfor hissi için."
+  },
+  {
+    name:"Caudalie VinoHydra Moisturizing Cleansing Gel",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"",
+    note:"Nem odaklı temizleme alternatifi."
+  },
+  {
+    name:"Skin401 Gentle Moist Cleansing Gel",
+    price:"Yaklaşık 600 TL",
+    img:"",
+    note:"Nemlendirici temizleme jeli."
+  },
+  {
+    name:"Cetaphil Gentle Skin Cleanser",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"",
+    note:"Nazik temizleme alternatifi."
+  },
+  {
+    name:"Avène XeraCalm A.D Cleansing Oil",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"",
+    note:"Çok kuru ciltler için temizleme alternatifi."
+  },
+  {
+    name:"Eucerin DermatoCLEAN Mild Cleansing Milk",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"",
+    note:"Hassas ve kuru ciltler için alternatif."
+  },
+  {
+    name:"Simple Kind To Skin Moisturising Facial Wash",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"",
+    note:"Günlük temizleme seçeneği."
+  },
+  {
+    name:"Bioderma Sensibio Foaming Gel",
+    price:"Yaklaşık 599 TL",
+    img:"https://beautysense.ca/media/catalog/product/_/4/_40330___bio_sensibio_gel_moussant___28727_.png.jpeg?canvas=900%3A900&fit=bounds&height=900&optimize=medium&width=900",
+    note:"Nazik temizleme alternatifi."
+  }
+],
+
+oily: [
+  {
+    name:"La Roche-Posay Effaclar Temizleyici Jel",
+    price:"Yaklaşık 430 TL",
+    img:"https://m.media-amazon.com/images/I/61CDmn1D8cL.jpg",
+    note:"Yağlı ve akneye eğilimli ciltler için."
+  },
+  {
+    name:"Bioderma Sebium Gel Moussant",
+    price:"Yaklaşık 568 TL",
+    img:"",
+    note:"Yağlı ve karma ciltler için temizleme alternatifi."
+  },
+  {
+    name:"Bioxcin Acnium Sebum Dengeleyici Yüz Yıkama Jeli",
+    price:"Yaklaşık 239 TL",
+    img:"",
+    note:"Yağlı ve akneye eğilimli ciltlere yönelik."
+  },
+  {
+    name:"COSRX Low pH Good Morning Gel Cleanser",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2025/06/12/15/0/aa5fe925-fda1-44b2-becb-94b5fae5fe5f.jpg",
+    note:"Düşük pH'lı jel temizleyici."
+  },
+  {
+    name:"Avène Cleanance Temizleme Jeli",
+    price:"Yaklaşık 460 TL",
+    img:"https://farmaciaguacci.it/image/catalog/prodotti%203/Avene%20Cleanance%20Gel%20-%20Detergente%20Purificante%20per%20pelli%20grasse%20a%20tendenza%20acneica%20-%20200%20ml.jpg",
+    note:"Yağlı ve akneye eğilimli ciltler için."
+  },
+  {
+    name:"CeraVe Köpüren Temizleyici",
+    price:"Yaklaşık 600 TL",
+    img:"",
+    note:"Normal ve yağlı ciltler için köpüren temizleyici."
+  },
+  {
+    name:"The Purest Solutions Salisilik Asit Temizleyici",
+    price:"Yaklaşık 262 TL",
+    img:"",
+    note:"Salisilik asit içeren arındırıcı alternatif."
+  },
+  {
+    name:"SVR Sebiaclear Gel Moussant",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"",
+    note:"Yağlı ve akneye eğilimli ciltler için alternatif."
+  },
+  {
+    name:"Vichy Normaderm Phytosolution Purifying Gel",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"",
+    note:"Yağlı ciltler için arındırıcı temizleme."
+  },
+  {
+    name:"Neutrogena Hydro Boost Water Gel Cleanser",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"",
+    note:"Jel dokulu günlük temizleme alternatifi."
+  }
+],
+
+combination: [
+  {
+    name:"Bioderma Sebium Gel Moussant",
+    price:"Yaklaşık 568 TL",
+    img:"",
+    note:"Karma ve yağlı ciltler için."
+  },
+  {
+    name:"Avène Cleanance Temizleme Jeli",
+    price:"Yaklaşık 460 TL",
+    img:"https://farmaciaguacci.it/image/catalog/prodotti%203/Avene%20Cleanance%20Gel%20-%20Detergente%20Purificante%20per%20pelli%20grasse%20a%20tendenza%20acneica%20-%20200%20ml.jpg",
+    note:"Özellikle yağlanmaya eğilimli bölgeler için."
+  },
+  {
+    name:"The Purest Solutions Temizleyici Jelleri",
+    price:"Yaklaşık 262 TL",
+    img:"",
+    note:"İçerik ve formülünü cilt ihtiyacına göre seç."
+  },
+  {
+    name:"Simple Kind To Skin Refreshing Facial Wash",
+    price:"Yaklaşık 225 TL",
+    img:"",
+    note:"Günlük nazik temizleme alternatifi."
+  },
+  {
+    name:"CeraVe Köpüren Temizleyici",
+    price:"Yaklaşık 600 TL",
+    img:"",
+    note:"Normal ve yağlı ciltlere yönelik."
+  },
+  {
+    name:"La Roche-Posay Effaclar Temizleyici",
+    price:"Yaklaşık 430 TL",
+    img:"https://m.media-amazon.com/images/I/61CDmn1D8cL.jpg",
+    note:"Yağlanmaya eğilimli bölgeler için."
+  },
+  {
+    name:"Cosmed Karma Cilt Yüz Yıkama Jeli",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"",
+    note:"Karma ciltler için ürün alternatifi."
+  },
+  {
+    name:"Bioderma Sensibio Foaming Gel",
+    price:"Yaklaşık 599 TL",
+    img:"https://beautysense.ca/media/catalog/product/_/4/_40330___bio_sensibio_gel_moussant___28727_.png.jpeg?canvas=900%3A900&fit=bounds&height=900&optimize=medium&width=900",
+    note:"Daha nazik temizleme isteyenler için."
+  },
+  {
+    name:"Vichy Pureté Thermale Fresh Cleansing Gel",
+    price:"Yaklaşık 579 TL",
+    img:"https://resources.sears.com.mx/medios-plazavip/fotos/productos_sears1/original/3111393.jpg",
+    note:"Tüm cilt tiplerine uygun temizleme alternatifi."
+  },
+  {
+    name:"COSRX Low pH Good Morning Gel Cleanser",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2025/06/12/15/0/aa5fe925-fda1-44b2-becb-94b5fae5fe5f.jpg",
+    note:"Düşük pH'lı jel temizleyici."
+  }
+],
+
+sensitive: [
+  {
+    name:"La Roche-Posay Toleriane Caring Wash",
+    price:"Yaklaşık 1.056 TL",
+    img:"",
+    note:"Nazik temizleme alternatifi."
+  },
+  {
+    name:"CeraVe Nemlendiren Temizleyici",
+    price:"Yaklaşık 892 TL",
+    img:"https://ipharmacy.co.nz/cdn/shop/files/ceravehydratingcleanser473.png?v=1758586489&width=1445",
+    note:"Seramid ve hyalüronik asit içeren temizleyici."
+  },
+  {
+    name:"Round Lab 1025 Dokdo Cleanser",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"",
+    note:"Nazik jel temizleyici."
+  },
+  {
+    name:"Beauty of Joseon Green Plum Refreshing Cleanser",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"",
+    note:"Hafif jel temizleyici alternatifi."
+  },
+  {
+    name:"Bioderma Sensibio Foaming Gel",
+    price:"Yaklaşık 599 TL",
+    img:"https://beautysense.ca/media/catalog/product/_/4/_40330___bio_sensibio_gel_moussant___28727_.png.jpeg?canvas=900%3A900&fit=bounds&height=900&optimize=medium&width=900",
+    note:"Hassas ciltler için nazik temizleme."
+  },
+  {
+    name:"Avène Tolérance Extremely Gentle Cleanser",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"",
+    note:"Hassas ciltlere yönelik nazik bakım."
+  },
+  {
+    name:"Cetaphil Gentle Skin Cleanser",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"",
+    note:"Nazik temizleme alternatifi."
+  },
+  {
+    name:"Simple Kind To Skin Refreshing Facial Wash",
+    price:"Yaklaşık 225 TL",
+    img:"",
+    note:"Günlük nazik temizleme."
+  },
+  {
+    name:"Eucerin DermatoCLEAN Mild Cleansing Milk",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"",
+    note:"Nazik temizleme alternatifi."
+  },
+  {
+    name:"Uriage Toléderm Cleansing Milk",
+    price:"Fiyatı mağazaya göre değişir",
+    img:"",
+    note:"Hassas ciltlere yönelik alternatif."
+  }
+]};
+
+
+/* ÜRÜNLERİ EKRANA BAS */
+
+function renderProducts(skin) {
+  const grid = document.getElementById("productGrid");
+  grid.innerHTML = "";
+
+  products[skin].forEach(product => {
+    const card = document.createElement("article");
+    card.className = "product-card";
+
+    const imageArea = product.img
+      ? '<img class="product-image" loading="lazy" alt="' +
+        product.name.replace(/"/g,"&quot;") +
+        '" src="' + product.img + '">'
+      : '<div class="product-placeholder">🧴<span>Ürün görseli</span></div>';
+
+    card.innerHTML = `
+      ${imageArea}
+      <h4>${product.name}</h4>
+      <div class="product-price">${product.price}</div>
+      <small>${product.note}</small>
+      <a class="product-link" target="_blank" rel="noopener"
+         href="https://www.akakce.com/yuz-temizleme-jeli.html">
+         Fiyatları Karşılaştır ♡
+      </a>
+    `;
+
+    grid.appendChild(card);
+  });
+}
+
 </script>
 
 </body>
